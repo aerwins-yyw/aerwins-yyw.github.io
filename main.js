@@ -31,7 +31,7 @@
       <a href="aerie.html" class="nav-link" data-en="Aerie" data-zh="Aerie" data-id="Aerie" data-fr="Aerie">Aerie</a>
       <a href="education.html" class="nav-link" data-en="Education" data-zh="教育" data-id="Pendidikan" data-fr="Formation">Education</a>
       <a href="certificates.html" class="nav-link" data-en="Certificates" data-zh="证书" data-id="Sertifikasi" data-fr="Certificats">Certificates</a>
-      <a href="resume.html" class="nav-link" data-en="Resume" data-zh="简历" data-id="Resume" data-fr="CV">Resume</a>
+      <a href="resume.html" class="nav-link" data-en="Résumé" data-zh="简历" data-id="Resume" data-fr="CV">Résumé</a>
     </div>
     <div class="nav-right">
       <div class="lang-toggle">${langButtons()}</div>
@@ -52,7 +52,7 @@
     <a href="aerie.html" class="nav-link" data-en="Aerie" data-zh="Aerie" data-id="Aerie" data-fr="Aerie">Aerie</a>
     <a href="education.html" class="nav-link" data-en="Education" data-zh="教育" data-id="Pendidikan" data-fr="Formation">Education</a>
     <a href="certificates.html" class="nav-link" data-en="Certificates" data-zh="证书" data-id="Sertifikasi" data-fr="Certificats">Certificates</a>
-    <a href="resume.html" class="nav-link" data-en="Resume" data-zh="简历" data-id="Resume" data-fr="CV">Resume</a>
+    <a href="resume.html" class="nav-link" data-en="Résumé" data-zh="简历" data-id="Resume" data-fr="CV">Résumé</a>
     <div class="nav-mobile-toggles">
       <div class="lang-toggle">${langButtons()}</div>
       <div class="lang-toggle">
