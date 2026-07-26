@@ -22,37 +22,37 @@
   <section class="section fade-in">
     <p class="section-label">01</p>
     <h2 class="section-title">Problem</h2>
-    <p class="section-desc">A real pastry business needed a proper e-commerce presence: a way for customers to browse and order online, pay securely, and get updates on their order, plus a way for the owner to actually see and understand what's happening in the business day to day.</p>
+    <p class="section-desc">Lauren's Pâtisserie is a real, home-based pastry business in Indonesia. Before this platform, order-taking, payment confirmation, delivery coordination, and customer communication had no dedicated system: everything ran through ad hoc channels. There was no single source of truth for orders, no online payment collection, no structured delivery pricing, and no way for the owner to see revenue, top customers, or reviews without manually tallying them.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">02</p>
     <h2 class="section-title">Solution / System Type</h2>
-    <p class="section-desc">A full-stack platform built and owned end-to-end: a Next.js storefront, a Flutter mobile app, and a NestJS/Prisma/PostgreSQL API, tied together with JWT authentication.</p>
+    <p class="section-desc">A four-app system built and owned end-to-end: a Next.js customer storefront for browsing, cart, and checkout; a Flutter mobile app mirroring the same customer flows on iOS and Android; an admin dashboard for order management, product catalog, and revenue/CRM views, with a Claude-powered natural-language assistant layered on top; and a single API (NestJS, Prisma, PostgreSQL) backing all three clients behind one shared contract, with JWT authentication.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">03</p>
     <h2 class="section-title">Process</h2>
-    <p class="section-desc">Payments run through Midtrans, and customers are kept in the loop through WhatsApp, email, and Telegram order notifications. The admin dashboard doubles as a lightweight CRM, giving the owner live revenue, order, customer, and review data in one place.</p>
+    <p class="section-desc">The order lifecycle is modeled as an explicit state machine, from pending payment through confirmation, preparation, and delivery, with cancellation reachable from any stage along the way. Payment confirmation is driven entirely by a verified webhook from the payment provider, not a client-side "I paid" call, and that same event is what awards loyalty points and triggers notifications, so it was treated with production-grade care from the start. Delivery pricing is a deterministic quote (free within a set radius, a flat fee further out, and rejection beyond that), and customers get kept in the loop through WhatsApp, email, and Telegram order notifications, designed to fail silently so a notification outage never blocks the underlying order.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">04</p>
     <h2 class="section-title">Data Source</h2>
-    <p class="section-desc">The platform runs on real, live business data (real customers, real orders, and real payments) rather than a demo or seed dataset.</p>
+    <p class="section-desc">The platform runs on real, live business data (real customers, real orders moving through the full lifecycle, real payment webhooks, and real product/review submissions, with reviews unlocking only after a delivered order) rather than a demo or seed dataset. Day-by-day revenue combines online orders with manually entered offline (in-store) sales, so the dashboard reflects the whole business, not just what happens online.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">05</p>
     <h2 class="section-title">Result</h2>
-    <p class="section-desc">The owner can track the business from a single dashboard, including a Claude-powered AI assistant that answers natural-language questions and helps surface trends, feedback, and opportunities worth acting on.</p>
+    <p class="section-desc">A single owner now runs the whole order pipeline, from browsing through delivery, through one system instead of scattered manual coordination. The admin dashboard doubles as a lightweight CRM: a live summary of users, products, orders, and revenue split by product versus delivery, a day-by-day revenue and order-count trend, a top-customers-by-spend leaderboard with loyalty points, and full order, review, and offline-sales listings. Layered on top is a Claude-powered assistant that answers natural-language questions grounded in the business's actual live numbers and helps surface trends, feedback, and opportunities worth acting on. It only has read access, by design, so it can point things out but never change anything on its own.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">06</p>
     <h2 class="section-title">Challenges &amp; Opportunities</h2>
-    <p class="section-desc">Building for a live, real-money business meant treating payment and order-status logic with production-grade care from the start. Looking ahead, there's room to grow the platform further, including expanding what the AI assistant can help with as the dashboard's data and the owner's needs evolve.</p>
+    <p class="section-desc">Building for a live, real-money business meant treating payment and order-status logic with production-grade care from the very first version rather than adding safeguards later. Product images are stored as compressed data directly in the database rather than a separate object store, a deliberate tradeoff that keeps the whole system running on zero extra infrastructure at the cost of larger query payloads as the catalog and review volume grow; migrating to object storage is a known lever if that ever becomes the bottleneck. Looking ahead, there's room to grow the platform further, including expanding what the AI assistant can help with as the dashboard's data and the owner's needs evolve, for example drafting customer replies or suggesting restock actions on top of the read-only foundation already shipped.</p>
   </section>
 
   <div style="margin-top:8px">

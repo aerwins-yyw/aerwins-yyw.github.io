@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpaceX Landing Prediction: One-Page Pitch — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <p class="page-header-eyebrow">Project Pitch</p>
+    <h1 class="page-header-title">SpaceX Falcon 9 Landing Prediction</h1>
+    <p class="page-header-sub">Estimating the cost advantage SpaceX holds from reusing Falcon 9 first stages, for the IBM Data Science capstone's scenario of pricing a competing launch bid.</p>
+  </div>
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title">Problem</h2>
+    <p class="section-desc">A typical Falcon 9 launch costs around $62 million, versus more than $165 million for other providers, largely because SpaceX reuses first-stage boosters instead of discarding them after every flight. For a competing launch provider (or anyone evaluating whether to bid against SpaceX for a satellite launch contract), knowing the probability that a given first stage will land successfully, and therefore be reusable, is directly tied to understanding and challenging that cost advantage.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title">Solution / System Type</h2>
+    <p class="section-desc">A full data-science pipeline built for the IBM Data Science capstone: data collection from two independent sources, SQL-based exploratory analysis, geospatial analysis of launch sites, an interactive dashboard, and four classification models (logistic regression, SVM, decision tree, and KNN) trained to predict first-stage landing success or failure from launch features.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title">Process</h2>
+    <p class="section-desc">Launch records (flight number, date, booster version, payload mass, orbit, launch site, landing outcome) were collected from SpaceX's own REST API and cross-checked against an independently scraped Wikipedia table of Falcon 9 and Falcon Heavy launches, then wrangled into a binary success/fail label. Exploratory analysis combined SQL queries (for example, total payload delivered for NASA's Commercial Resupply missions) with an interactive Folium map of launch-site locations and success rates, plus a Plotly Dash dashboard for exploring payload, site, and outcome relationships. Four classifiers were then trained on standardized features with an 80/20 train-test split and hyperparameter tuning via grid search, and compared on the held-out test set.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title">Data Source</h2>
+    <p class="section-desc">SpaceX's own REST API for structured launch records, plus an independently scraped Wikipedia table of Falcon 9 and Falcon Heavy launches used as a cross-check on the API data, covering roughly 100 historical launches with their launch-site, payload, orbit, and landing-outcome details.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title">Result</h2>
+    <p class="section-desc">All four models performed similarly on the held-out test set, at around 83% accuracy. The exploratory analysis backing this up found that launch success rate has clearly improved over time (from 0% in the earliest years to consistently 80%+ by 2019-2020), that certain orbits (ES-L1, GEO, HEO, SSO) had a 100% success rate in the data, and that launch sites cluster near the equator, which reduces fuel needs by taking advantage of Earth's rotational speed.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">06</p>
+    <h2 class="section-title">Challenges &amp; Opportunities</h2>
+    <p class="section-desc">With roughly 100 historical launches to learn from, there's a real limited-data ceiling here, similar to the movie and wine-quality projects. Four very different classifier types converging on almost the same 83% accuracy is itself informative: it suggests the data's signal ceiling has been reached rather than that a smarter algorithm would meaningfully improve on it, so further gains would likely need new features (more granular payload or mission specs, for instance) rather than a different model, a useful negative result about where model choice stops mattering.</p>
+  </section>
+
+  <div style="margin-top:8px">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

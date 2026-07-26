@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Wine Quality Classification: One-Page Pitch — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <p class="page-header-eyebrow">Project Pitch</p>
+    <h1 class="page-header-title">Red Wine Quality Classification</h1>
+    <p class="page-header-sub">Classifying Portuguese red wines as higher or lower quality from physicochemical lab measurements alone, comparing six classifier types on both raw and class-balanced data.</p>
+  </div>
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title">Problem</h2>
+    <p class="section-desc">Wine quality assessment traditionally relies on human tasting panels, which is slow and hard to scale. Can objective physicochemical measurements alone (acidity, sulphates, alcohol content, and similar lab values) predict whether a wine will be rated high or low quality, with no information at all about grape variety, brand, or price? That last constraint is real, not a simplification: this dataset deliberately excludes those fields for privacy and licensing reasons, which is a common situation for automating part of a quality-control process from limited sensor or lab data.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title">Solution / System Type</h2>
+    <p class="section-desc">A classification problem (the target is a category, "good" or "bad," not a number), addressed by training and comparing six different classifier types: logistic regression, KNN, SVM, SGD, random forest, and gradient boosting. Because the dataset has noticeably more of one quality class than the other, every model was trained and evaluated on both the original imbalanced data and a class-balanced resample, to see which strategy actually generalizes better rather than assuming one is obviously right.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title">Process</h2>
+    <p class="section-desc">The pipeline started with exploratory analysis, outlier removal, and normalization (using Box-Cox and Yeo-Johnson transforms to correct skewed distributions), then feature selection using both a Chi-Square test and Random Forest importance scores, comparing which features actually mattered on the imbalanced data versus the balanced data. All six classifiers were then trained on both versions of the dataset and evaluated using ROC curves, AUC, sensitivity, specificity, precision, and accuracy at a threshold optimized per model rather than a fixed default cutoff.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title">Data Source</h2>
+    <p class="section-desc">The Portuguese "Vinho Verde" red wine dataset (Cortez et al., 2009, via Kaggle): physicochemical lab measurements only, with no grape variety, brand, or price data available, since those fields are withheld from the public dataset for privacy and licensing reasons.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title">Result</h2>
+    <p class="section-desc">On the imbalanced dataset, logistic regression performed best (AUC 0.858, sensitivity 0.833, specificity 0.771 at an optimal threshold of 0.130). On the class-balanced dataset, KNN performed best (AUC 0.880, sensitivity 0.867, specificity 0.745 at a threshold of 0.5), the strongest result across both approaches.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">06</p>
+    <h2 class="section-title">Challenges &amp; Opportunities</h2>
+    <p class="section-desc">An honest comparison against a public Kaggle submission that reached 92% accuracy with heavier feature engineering put this project's balanced-data KNN model, at roughly 80% accuracy, clearly behind it, a deliberate choice to report that gap rather than only the flattering numbers. The dataset's exclusion of grape variety, brand, and price, for privacy reasons, likely caps how much further accuracy could realistically go without those features, a real data-availability constraint rather than a modeling shortfall, and a reminder that "more feature engineering" isn't always available as an option in real datasets.</p>
+  </section>
+
+  <div style="margin-top:8px">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart City Policy Impact: One-Page Pitch — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <p class="page-header-eyebrow">Project Pitch</p>
+    <h1 class="page-header-title">Smart City Policy Impact Modeling</h1>
+    <p class="page-header-sub">Measuring whether the ASEAN Smart Cities Network causally improved urban development outcomes, not just correlated with them, using causal inference rather than a standard regression.</p>
+  </div>
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title">Problem</h2>
+    <p class="section-desc">Governments invest heavily in "smart city" initiatives on the assumption that they drive economic development. But member cities in a network like ASEAN's could simply be the cities that were already growing faster, or already attracting more investment, for reasons that have nothing to do with the network itself. A simple before/after or correlation-based comparison can't tell the difference between "the network caused this growth" and "these cities were going to grow anyway." Answering the causal question properly needed a method built for exactly that distinction.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title">Solution / System Type</h2>
+    <p class="section-desc">A causal-inference study for a master's thesis, not a predictive machine-learning model: the Generalized Synthetic Control Method (GSCM) implemented in R. The analysis is grounded in Schumpeter's theory of innovation, which frames smart city initiatives as drivers of growth through technological and institutional innovation and entrepreneurship, giving the empirical question a theoretical mechanism to test rather than just a correlation to report.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title">Process</h2>
+    <p class="section-desc">For each treated (network-member) municipality, GSCM builds a "synthetic" counterfactual version of that city, a weighted combination of untreated municipalities chosen to match its pre-treatment trajectory as closely as possible. The treated city's actual post-treatment path is then compared against its synthetic twin; the gap between the two is the estimated effect of network membership. This was run across panel data spanning 500+ municipalities, including 507 non-member cities and regencies used purely as control units to build the synthetic counterfactuals. The result was then stress-tested with placebo tests: re-running the same method on fake treatment assignments or dates where no real effect should exist, to check that the estimated effect isn't just an artifact of the method or the data.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title">Data Source</h2>
+    <p class="section-desc">Multi-year panel data covering economic and development indicators across ASEAN member and non-member cities and regencies, with membership in the ASEAN Smart Cities Network as the treatment variable and 507 non-member cities and regencies serving as the pool of control units.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title">Result</h2>
+    <p class="section-desc">Member cities' economic output rose 16.94% four years after implementation (average treatment effect = 0.1462, 95% confidence interval: 0.1268 to 0.1656), a result the placebo tests confirmed as robust rather than a statistical fluke.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">06</p>
+    <h2 class="section-title">Challenges &amp; Opportunities</h2>
+    <p class="section-desc">Credible causal inference at this scale depends on having enough comparable untreated units to build a convincing synthetic counterfactual; 507 non-member cities and regencies made that feasible here, but the same approach would struggle in a setting with far fewer control units available. The biggest methodological risk is a confounder that shifts differently for treated versus control units right around the treatment date, which is exactly what the placebo tests are designed to catch. More broadly, the same GSCM approach generalizes well beyond smart cities: it's a practical way to evaluate almost any place-based policy where a randomized controlled trial simply isn't possible, which describes most real government programs.</p>
+  </section>
+
+  <div style="margin-top:8px">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

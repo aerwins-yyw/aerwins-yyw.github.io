@@ -22,39 +22,41 @@
   <section class="section fade-in">
     <p class="section-label">01</p>
     <h2 class="section-title">Problem</h2>
-    <p class="section-desc">Personal productivity tools are fragmented: email, calendar, to-do lists, notes, and market-watching apps all live in separate places, and most chat assistants have no persistent memory between conversations. Every session starts from scratch, with no awareness of ongoing priorities or past context.</p>
+    <p class="section-desc">Personal productivity tools are fragmented: email, calendar, to-do lists, notes, and market-watching apps all live in separate places, and most chat assistants have no persistent memory between conversations. Every session starts from scratch, with no awareness of ongoing priorities or past context. On top of that, most assistants are purely reactive: they wait to be asked instead of noticing what needs attention on their own.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">02</p>
     <h2 class="section-title">Solution / System Type</h2>
-    <p class="section-desc">A conversational AI agent (Telegram bot + companion web dashboard) built on Claude (Opus/Sonnet 4.6), with an agentic tool-use loop that can chain multiple actions per request. It maintains a structured long-term knowledge base and long-term memory store so it retains context, preferences, and priorities across sessions rather than treating each message as a cold start.</p>
+    <p class="section-desc">A long-running, stateful conversational agent (Telegram bot plus a companion web dashboard) built on Claude, not a stateless chatbot. It runs an agentic tool-use loop that can chain several actions per request, backed by a structured, git-tracked knowledge base (bio and context, current priorities, playbooks for recurring workflows, per-project status notes, and a running log of past decisions) that gets loaded into every conversation, so it retains context, preferences, and priorities across sessions instead of treating each message as a cold start. A small number of specific people, beyond the primary user, can message it directly in a locked-down mode limited to reporting status on the one project they're responsible for, keeping full assistant access reserved for the owner.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">03</p>
     <h2 class="section-title">Process</h2>
-    <p class="section-desc">The assistant runs continuously: it receives messages via Telegram (or the web dashboard), builds a context-aware prompt from its knowledge base and memory, and works through a tool-use loop to fulfill requests, such as drafting documents, updating a calendar, managing a to-do list, or pulling market data. A background scheduler also runs proactive routines, such as a daily briefing, without being asked. Actions with real-world effect (sending a message, placing a trade) require explicit confirmation before execution.</p>
+    <p class="section-desc">The assistant runs continuously across two entry points, Telegram and a FastAPI web dashboard (to-do list, calendar, memories, live activity feed), served from one process. Each incoming message goes through a consistent pipeline: persist the message, build a context-aware system prompt from the knowledge base and memory (tailored per platform, terser on chat, fuller on the dashboard), run the Claude tool-use loop against a wide tool schema, execute whichever tools are called, then persist and stream the reply back. A background scheduler fires proactive routines on its own, such as a daily morning briefing and an evening reflection, without being asked. Actions with a real-world effect, sending a message or placing a trade, require explicit confirmation before the assistant actually executes them.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">04</p>
     <h2 class="section-title">Data Source</h2>
-    <p class="section-desc">A structured set of long-term-memory and preference files defines what the assistant knows about its user, combined with a local database for tasks, conversation history, and saved facts. External data comes from standard productivity APIs (email, calendar, documents, spreadsheets, cloud storage) and, for the market-analysis skill, public real-time price feeds for stocks, ETFs, and crypto.</p>
+    <p class="section-desc">The knowledge base is a set of version-controlled Markdown files read directly off disk at prompt-build time (no vector database or retrieval step; the relevant context file is injected whole). Conversations, tasks, memories, and project updates persist in a local database. External data comes from standard productivity APIs (email, calendar, documents, spreadsheets, cloud storage) and, for the market-analysis skill, public real-time price feeds for stocks, ETFs, and crypto, plus voice-note transcription for hands-free input.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">05</p>
     <h2 class="section-title">Result</h2>
-    <p class="section-desc">A single assistant reachable via Telegram and email that handles scheduling, a dashboard with to-do list and calendar, long-term memory, cloud drive access, document creation, voice commands, and daily reminders. An added skill computes RSI and volatility-based signals for a watchlist and can execute trades through a brokerage API (paper-trading by default).</p>
+    <p class="section-desc">A single assistant reachable via Telegram and email that handles scheduling, a dashboard with to-do list and calendar, long-term memory, cloud drive access, document creation, voice commands, and daily reminders. An added skill computes RSI and annualized volatility signals from price history for a watchlist, models the probability of hitting analyst price targets, and can place real buy or sell orders through a brokerage API (paper-trading by default). It also runs unattended: briefings and reflections fire on a schedule, and status updates from the small circle of contributors are collected passively and surfaced on request rather than living in a chat someone has to remember to check.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">06</p>
     <h2 class="section-title">Challenges &amp; Opportunities</h2>
     <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
-      <li>Balancing how much context to load per request against cost and latency as the knowledge base grows, without falling back to lossy retrieval.</li>
-      <li>Moving the "confirm before sending/trading" safeguard from a prompt-level instruction toward a stronger, code-enforced gate: especially important given the trade-execution skill can operate in a live-money mode.</li>
+      <li><strong>No retrieval layer.</strong> The entire knowledge base loads into every system prompt (mitigated with prompt caching to keep the token cost down on repeat calls), which is simple and fully faithful to the source but won't scale indefinitely as the knowledge base grows.</li>
+      <li><strong>Confirmation-before-send is currently a prompt-level instruction, not a hard code gate.</strong> Moving it to a stronger, code-enforced check is the highest-priority item on the list, especially given the trade-execution skill can be configured to run in live-money mode.</li>
+      <li><strong>Contributor access is enforced by an instruction embedded in the system prompt</strong> for the restricted mode, not a separate tool allowlist beyond what's actually wired in; worth periodically verifying it stays inside those rails.</li>
+      <li><strong>Opportunity:</strong> the restricted-contributor pattern (one project, one person, one narrow prompt) is a reusable shape for adding more limited-access reporters without growing anyone's access beyond what they need, and could generalize into a proper role/permission table.</li>
       <li>Extending the assistant's proactive/scheduled routines and generalizing its permission model as more integrations are added.</li>
     </ul>
   </section>

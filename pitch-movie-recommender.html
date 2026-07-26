@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Recommendation Engine: One-Page Pitch — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <p class="page-header-eyebrow">Project Pitch</p>
+    <h1 class="page-header-title">Production-Grade Movie Recommendation Engine</h1>
+    <p class="page-header-sub">Predicting how a user would rate a movie they hadn't seen, the core problem behind recommender systems, using a 10-million-rating MovieLens subset for the Harvard Data Science capstone.</p>
+  </div>
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title">Problem</h2>
+    <p class="section-desc">Every "you might also like" recommendation ultimately rests on the same question: how would this specific person rate something they haven't experienced yet? Getting a reliable answer at scale, across tens of thousands of movies and well over a hundred thousand users, is the core modeling problem behind recommender systems, and a naive approach (like just using each movie's average rating) leaves a lot of predictable variation on the table.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title">Solution / System Type</h2>
+    <p class="section-desc">A supervised regression problem solved through progressively richer models, ending in regularized matrix factorization, the same family of technique behind the original Netflix Prize-winning recommenders. Each model was validated against a held-out test set before moving to the next, and the final model was only evaluated once against a separate final hold-out set that had never been touched during development, to get an honest read on real-world accuracy.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title">Process</h2>
+    <p class="section-desc">The model evolved in stages: a constant-value baseline, then the dataset's global mean rating, then a movie-specific effect, then user and genre effects added on top, then an attempt at a time effect (tried three ways: GAM, kernel smoothing, and LOESS), then regularization to shrink noisy effects estimated from very few ratings, and finally matrix factorization using Funk's SVD algorithm. The number of latent features for the factorization was tuned by testing a range of candidate values and picking the one with the lowest error on the test set, landing on 12 features as the sweet spot between underfitting and overfitting.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title">Data Source</h2>
+    <p class="section-desc">The MovieLens 10M dataset from GroupLens research lab (via the dslabs package): roughly 10 million ratings across 27,000 movies from more than 138,000 users, split into a training set, a test set for model selection, and a final hold-out set reserved exclusively for the last, single evaluation.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title">Result</h2>
+    <p class="section-desc">RMSE improved at every stage: 1.4659 for a constant baseline, 1.0600 using the dataset mean, 0.9432 adding a movie effect, 0.8658 adding user and genre effects, 0.8647 after regularization, and 0.8018 for the final regularized matrix-factorization model (12 latent features) on the untouched final hold-out set, the model actually used for the project's conclusion.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">06</p>
+    <h2 class="section-title">Challenges &amp; Opportunities</h2>
+    <p class="section-desc">Adding a time effect, tried three different ways, didn't meaningfully improve accuracy over the simpler movie/user/genre model, a useful negative result showing that more modeling complexity doesn't automatically pay off. Matrix factorization needed careful handling of users or movies present in the final hold-out set but rare or absent in training, to avoid the model silently failing on data it had never really learned from. A final RMSE of 0.80 is a solid result but still leaves real average error on the table, and closing that gap further would trade meaningfully more complexity for comparatively smaller gains, a genuine cost/benefit call rather than an unfinished job.</p>
+  </section>
+
+  <div style="margin-top:8px">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
