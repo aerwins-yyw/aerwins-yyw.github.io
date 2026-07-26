@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Face-Pay: One-Page Pitch — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <p class="page-header-eyebrow">Project Pitch</p>
+    <h1 class="page-header-title">Face-Pay: Computer-Vision Payment Kiosk</h1>
+    <p class="page-header-sub">A face-payment wallet prototype for a venture targeting mall food-court payments, built in collaboration with a nutritionist.</p>
+  </div>
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title">Problem</h2>
+    <p class="section-desc">Paying at a food court today means fumbling for a card, phone, or cash at every stall. A payment system built around face recognition also needs to solve a harder problem than "does the face match": a live match alone isn't a safe basis for approving a charge, since a photo or video replay can defeat naive face-only payment and the person being matched never explicitly approves the amount.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title">Solution / System Type</h2>
+    <p class="section-desc">A kiosk-based face-payment wallet that separates <em>recognizing</em> a person from <em>authorizing</em> a charge: liveness detection (anti-spoofing) and face recognition run on local ONNX models to identify who's at the kiosk, and a PIN confirms the actual payment. Nothing is charged from a face match alone.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title">Process</h2>
+    <p class="section-desc">A user enrolls a face and sets a PIN, tops up a wallet balance, and pays at a kiosk by looking at a camera. The kiosk runs liveness detection first, then face recognition; the user then confirms the amount with their PIN, which posts a transaction to an append-only ledger. Biometric data is stored Fernet-encrypted.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title">Data Source</h2>
+    <p class="section-desc">Face data comes from the user's own enrollment at the kiosk (a live camera capture), not from an external dataset or third-party provider.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title">Result</h2>
+    <p class="section-desc">A working prototype covering account creation, wallet top-up, face enrollment, and the full recognize-then-confirm kiosk payment flow, backed by an automated test suite. Still in development, not yet handling real payments or production-scale traffic.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">06</p>
+    <h2 class="section-title">Challenges &amp; Opportunities</h2>
+    <p class="section-desc">Key open work includes hardening the system for concurrent/multi-kiosk use, integrating a real payment gateway in place of the current simulated top-up, and building out biometric data consent and retention handling before any real user's face is enrolled in production.</p>
+  </section>
+
+  <div style="margin-top:8px">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

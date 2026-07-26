@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ej: One-Page Pitch — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <p class="page-header-eyebrow">Project Pitch</p>
+    <h1 class="page-header-title">EJ: Personal AI Assistant</h1>
+    <p class="page-header-sub">A personal AI assistant built on Claude that manages scheduling, tasks, memory, and daily communication over Telegram and email, with an optional skill for market analysis and trade execution.</p>
+  </div>
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title">Problem</h2>
+    <p class="section-desc">Personal productivity tools are fragmented: email, calendar, to-do lists, notes, and market-watching apps all live in separate places, and most chat assistants have no persistent memory between conversations. Every session starts from scratch, with no awareness of ongoing priorities or past context.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title">Solution / System Type</h2>
+    <p class="section-desc">A conversational AI agent (Telegram bot + companion web dashboard) built on Claude (Opus/Sonnet 4.6), with an agentic tool-use loop that can chain multiple actions per request. It maintains a structured long-term knowledge base and long-term memory store so it retains context, preferences, and priorities across sessions rather than treating each message as a cold start.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title">Process</h2>
+    <p class="section-desc">The assistant runs continuously: it receives messages via Telegram (or the web dashboard), builds a context-aware prompt from its knowledge base and memory, and works through a tool-use loop to fulfill requests, such as drafting documents, updating a calendar, managing a to-do list, or pulling market data. A background scheduler also runs proactive routines, such as a daily briefing, without being asked. Actions with real-world effect (sending a message, placing a trade) require explicit confirmation before execution.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title">Data Source</h2>
+    <p class="section-desc">A structured set of long-term-memory and preference files defines what the assistant knows about its user, combined with a local database for tasks, conversation history, and saved facts. External data comes from standard productivity APIs (email, calendar, documents, spreadsheets, cloud storage) and, for the market-analysis skill, public real-time price feeds for stocks, ETFs, and crypto.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title">Result</h2>
+    <p class="section-desc">A single assistant reachable via Telegram and email that handles scheduling, a dashboard with to-do list and calendar, long-term memory, cloud drive access, document creation, voice commands, and daily reminders. An added skill computes RSI and volatility-based signals for a watchlist and can execute trades through a brokerage API (paper-trading by default).</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">06</p>
+    <h2 class="section-title">Challenges &amp; Opportunities</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li>Balancing how much context to load per request against cost and latency as the knowledge base grows, without falling back to lossy retrieval.</li>
+      <li>Moving the "confirm before sending/trading" safeguard from a prompt-level instruction toward a stronger, code-enforced gate: especially important given the trade-execution skill can operate in a live-money mode.</li>
+      <li>Extending the assistant's proactive/scheduled routines and generalizing its permission model as more integrations are added.</li>
+    </ul>
+  </section>
+
+  <div style="margin-top:8px">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

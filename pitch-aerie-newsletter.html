@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aerie Daily: One-Page Pitch — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <p class="page-header-eyebrow">Project Pitch</p>
+    <h1 class="page-header-title">Aerie Daily: AI Agent Developer Newsletter</h1>
+    <p class="page-header-sub">Building an agentic pipeline that drafts, self-verifies, and sends a daily newsletter teaching AI agent development.</p>
+  </div>
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title">Problem</h2>
+    <p class="section-desc">Learning to build AI agents well is scattered across docs, blog posts, and hype-driven takes, with no ordered, bite-sized daily path from curious developer to competent agent builder. Most AI newsletters either lean on hype language or blur the line between verified news and speculation. Time-constrained developers want one honest, five-minute-a-day signal, and a reliable way to trust that what they're reading is actually sourced.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title">Solution / System Type</h2>
+    <p class="section-desc">Aerie is an agentic pipeline that drafts, self-verifies, and sends a daily newsletter teaching AI agent development: Claude-driven drafting across three sections (daily lesson, AI news roundup, and case study) sourced via live web search, an independent verification pass that blocks sending on fabricated claims or brand/format violations, and Resend-based email delivery. It's a scheduled pipeline, not a chatbot: each issue runs through draft, verify, then send.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title">Process</h2>
+    <p class="section-desc">Each day, the pipeline reads the next topic from an ordered AI-agent-development curriculum and drafts all three sections (Today's Lesson, What's New, and Case Study), using live web search for the news section. A second, independent Claude pass then checks the full draft against an explicit checklist: no fabricated news or case-study details, no repeated curriculum topics, brand and format compliance, correct length, and no placeholder or leftover content. Only a passing issue gets sent; a failing draft is held and logged rather than silently patched and resubmitted, so problems get surfaced, not smoothed over.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title">Data Source</h2>
+    <p class="section-desc">Live web search sources the news roundup at send time, with every claim required to trace back to a real result from that run. Lesson content follows a hand-authored, ordered curriculum spanning agent foundations, tool use, memory, orchestration, reliability, and production topics.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title">Result</h2>
+    <p class="section-desc">The core pipeline (drafting, verification, and email delivery) is built end-to-end. The next milestones are the first live run and the first real send, followed by scheduling it to run daily and refining the brand and format based on real issues.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">06</p>
+    <h2 class="section-title">Challenges &amp; Opportunities</h2>
+    <p class="section-desc">The main design challenge is making the verification step trustworthy rather than a rubber stamp: running it as a genuinely independent pass, and periodically checking that it catches bad drafts rather than waving them through. Once live, the project doubles as a working demonstration of its own subject matter: an inspectable example of an agent that drafts, verifies, and gates its own output before anything goes out.</p>
+  </section>
+
+  <div style="margin-top:8px">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
