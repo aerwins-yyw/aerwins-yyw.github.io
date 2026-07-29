@@ -20,9 +20,97 @@
   </div>
 
   <section class="section fade-in">
+    <p class="section-label">Background</p>
+    <h2 class="section-title">Why this question matters</h2>
+    <p class="section-desc">As urbanization accelerates, ASEAN countries face increasingly complex urban governance challenges: traffic congestion, water scarcity, air pollution, growing social inequality, and infrastructure pressure.</p>
+
+    <div style="display:flex; flex-direction:column; gap:16px; margin:8px 0 24px;">
+      <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+        <div class="flourish-embed flourish-table" data-src="visualisation/22491269"><noscript><img src="https://public.flourish.studio/visualisation/22491269/thumbnail" width="100%" alt="table visualization" /></noscript></div>
+      </div>
+      <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+        <div class="flourish-embed flourish-table" data-src="visualisation/22500367"><noscript><img src="https://public.flourish.studio/visualisation/22500367/thumbnail" width="100%" alt="table visualization" /></noscript></div>
+      </div>
+      <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+        <div class="flourish-embed flourish-table" data-src="visualisation/22500218"><noscript><img src="https://public.flourish.studio/visualisation/22500218/thumbnail" width="100%" alt="table visualization" /></noscript></div>
+      </div>
+    </div>
+
+    <p class="section-desc">In response, ASEAN member states launched the ASEAN Smart Cities Network (ASCN) in 2018 to promote sustainable urban development through technological innovation and governance reform. ASCN introduced the ASEAN Smart Cities Framework, focused on three strategic goals, economic competitiveness, quality of life, and environmental sustainability, while encouraging cities to formulate localized action plans. By 2025, ASCN had expanded to 34 member cities and implemented 108 projects across six key areas: civic participation, health and well-being, public safety, environmental quality, infrastructure, and industrial innovation.</p>
+
+    <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border); margin-bottom:8px;">
+      <div class="flourish-embed flourish-map" data-src="visualisation/19956500"><noscript><img src="https://public.flourish.studio/visualisation/19956500/thumbnail" width="100%" alt="map visualization" /></noscript></div>
+    </div>
+    <p class="section-note" style="font-size:11px">ASCN member cities, as of 2025.</p>
+    <script src="https://public.flourish.studio/resources/embed.js"></script>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">Method</p>
+    <h2 class="section-title">Why causal inference, not correlation</h2>
+    <p class="section-desc">Measuring whether the ASEAN Smart Cities Network causally improved urban development outcomes follows the same logic as any policy impact study: compare a treatment group against a control group that is as similar as possible in every respect except the treatment itself.</p>
+
+    <div class="features" style="margin-bottom:24px;">
+      <div class="feature-card">
+        <h3 class="feature-title">Natural Science</h3>
+        <p class="feature-desc">A controlled experiment can hold every other variable fixed and change only the treatment, making the comparison clean by design.</p>
+      </div>
+      <div class="feature-card">
+        <h3 class="feature-title">Social Science &amp; Public Policy</h3>
+        <p class="feature-desc">Randomly assigning the treatment, the way a randomized controlled trial does, is how social science approximates the same clean comparison. But at the scale of a public policy like a smart-city network, finding or creating truly comparable untreated cities to randomize against is difficult, if not impossible.</p>
+      </div>
+    </div>
+
+    <p class="section-desc">That's exactly the challenge in a macro-scale experiment like public policy: having other cities that are otherwise identical to the treated ones, aside from the policy itself, is rarely realistic. Advances in causal-inference methods now make it possible to build a synthetic clone of each treated city instead, and ask the counterfactual question directly: what would have happened if the policy had never occurred?</p>
+
+    <div style="display:flex; flex-wrap:wrap; gap:24px; margin:8px 0 24px;">
+      <div style="flex:1 1 300px; min-width:260px;">
+        <svg viewBox="0 0 340 220" style="width:100%; height:auto; display:block;" role="img" aria-label="Difference-in-differences diagram">
+          <line x1="40" y1="180" x2="320" y2="180" stroke="var(--border-2)" stroke-width="1"/>
+          <line x1="40" y1="20" x2="40" y2="180" stroke="var(--border-2)" stroke-width="1"/>
+          <line x1="180" y1="20" x2="180" y2="180" stroke="var(--border-2)" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="180" y="14" text-anchor="middle" font-size="10" fill="var(--text-3)">Policy adopted</text>
+          <polyline points="40,140 180,110 320,50" fill="none" stroke="var(--accent)" stroke-width="2"/>
+          <polyline points="40,152 180,122 320,92" fill="none" stroke="var(--text-3)" stroke-width="2"/>
+          <line x1="322" y1="50" x2="322" y2="92" stroke="var(--text-4)" stroke-width="1"/>
+          <text x="328" y="75" font-size="9" fill="var(--text-3)">DiD</text>
+          <circle cx="40" cy="140" r="2.5" fill="var(--accent)"/>
+          <circle cx="320" cy="50" r="2.5" fill="var(--accent)"/>
+          <circle cx="40" cy="152" r="2.5" fill="var(--text-3)"/>
+          <circle cx="320" cy="92" r="2.5" fill="var(--text-3)"/>
+          <text x="180" y="200" text-anchor="middle" font-size="10" fill="var(--text-3)">Time</text>
+        </svg>
+        <p class="feature-desc" style="text-align:center; margin-top:4px;"><strong style="color:var(--accent)">&#9679;</strong> Treated &nbsp; <strong style="color:var(--text-3)">&#9679;</strong> Control group average</p>
+        <p class="feature-desc" style="text-align:center;">Difference-in-differences: assumes the treated and control groups would have kept moving in parallel without the policy.</p>
+      </div>
+      <div style="flex:1 1 300px; min-width:260px;">
+        <svg viewBox="0 0 340 220" style="width:100%; height:auto; display:block;" role="img" aria-label="Synthetic control diagram">
+          <line x1="40" y1="180" x2="320" y2="180" stroke="var(--border-2)" stroke-width="1"/>
+          <line x1="40" y1="20" x2="40" y2="180" stroke="var(--border-2)" stroke-width="1"/>
+          <line x1="180" y1="20" x2="180" y2="180" stroke="var(--border-2)" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="180" y="14" text-anchor="middle" font-size="10" fill="var(--text-3)">Policy adopted</text>
+          <polyline points="40,130 100,112 180,90 250,65 320,35" fill="none" stroke="var(--accent)" stroke-width="2"/>
+          <polyline points="40,133 100,114 180,92 250,89 320,84" fill="none" stroke="var(--text-3)" stroke-width="2" stroke-dasharray="5 4"/>
+          <line x1="322" y1="35" x2="322" y2="84" stroke="var(--text-4)" stroke-width="1"/>
+          <text x="326" y="62" font-size="9" fill="var(--text-3)">Effect</text>
+          <circle cx="40" cy="130" r="2.5" fill="var(--accent)"/>
+          <circle cx="320" cy="35" r="2.5" fill="var(--accent)"/>
+          <circle cx="40" cy="133" r="2.5" fill="var(--text-3)"/>
+          <circle cx="320" cy="84" r="2.5" fill="var(--text-3)"/>
+          <text x="180" y="200" text-anchor="middle" font-size="10" fill="var(--text-3)">Time</text>
+        </svg>
+        <p class="feature-desc" style="text-align:center; margin-top:4px;"><strong style="color:var(--accent)">&#9679;</strong> Treated &nbsp; <strong style="color:var(--text-3)">- - -</strong> Synthetic control</p>
+        <p class="feature-desc" style="text-align:center;">Synthetic control: builds a weighted synthetic match instead of assuming any single control group tracks the treated unit.</p>
+      </div>
+    </div>
+
+    <p class="section-desc">This project uses the Generalized Synthetic Control Method (GSCM), developed by Yiqing Xu (2017, <em>Political Analysis</em>), which measures the effect by comparing cities within the network that received the policy against synthetic units built from roughly 500 cities in the region that never joined.</p>
+  </section>
+
+  <section class="section fade-in">
     <p class="section-label">01</p>
     <h2 class="section-title">Problem</h2>
-    <p class="section-desc">Governments invest heavily in "smart city" initiatives on the assumption that they drive economic development. But member cities in a network like ASEAN's could simply be the cities that were already growing faster, or already attracting more investment, for reasons that have nothing to do with the network itself. A simple before/after or correlation-based comparison can't tell the difference between "the network caused this growth" and "these cities were going to grow anyway." Answering the causal question properly needed a method built for exactly that distinction.</p>
+    <p class="section-desc">Governments invest heavily in "smart city" initiatives on the assumption that they drive economic development. ASEAN, initiated by Singapore in 2018, established a network of smart cities in the region, believing that this network could be a catalyst for growth. But member cities in a network like ASEAN's could simply be the cities that were already growing faster, or already attracting more investment, for reasons that have nothing to do with the network itself. A simple before/after or correlation-based comparison can't tell the difference between "the network caused this growth" and "these cities were going to grow anyway." Answering the causal question properly needed a method built for exactly that distinction, on top of a theoretical justification for the claim.</p>
   </section>
 
   <section class="section fade-in">
@@ -34,7 +122,12 @@
   <section class="section fade-in">
     <p class="section-label">03</p>
     <h2 class="section-title">Process</h2>
-    <p class="section-desc">For each treated (network-member) municipality, GSCM builds a "synthetic" counterfactual version of that city, a weighted combination of untreated municipalities chosen to match its pre-treatment trajectory as closely as possible. The treated city's actual post-treatment path is then compared against its synthetic twin; the gap between the two is the estimated effect of network membership. This was run across panel data spanning 500+ municipalities, including 507 non-member cities and regencies used purely as control units to build the synthetic counterfactuals. The result was then stress-tested with placebo tests: re-running the same method on fake treatment assignments or dates where no real effect should exist, to check that the estimated effect isn't just an artifact of the method or the data.</p>
+    <ol class="feature-desc" style="padding-left:18px; display:flex; flex-direction:column; gap:12px; font-size:12px; color:var(--text-3); line-height:1.8;">
+      <li>"80% of data science work has to do with data collection and wrangling," and that held true here too. The first step was collecting data on different features of each city (population size, gross regional product, education level, life expectancy, and similar indicators), then running correlation tests to identify which features actually affect the outcome variable, since those become the confounders and control variables the model needs to account for.</li>
+      <li>For each treated (network-member) municipality, GSCM builds a "synthetic" counterfactual version of that city: a weighted combination of untreated municipalities chosen to match its pre-treatment trajectory as closely as possible.</li>
+      <li>The treated city's actual post-treatment path is then compared against its synthetic twin; the gap between the two is the estimated effect of network membership. This was run across panel data spanning 500+ municipalities, including 507 non-member cities and regencies used purely as control units to build the synthetic counterfactuals.</li>
+      <li>The result was then stress-tested with placebo tests: re-running the same method on fake treatment assignments or dates where no real effect should exist, to check that the estimated effect isn't just an artifact of the method or the data.</li>
+    </ol>
   </section>
 
   <section class="section fade-in">
@@ -52,7 +145,17 @@
   <section class="section fade-in">
     <p class="section-label">06</p>
     <h2 class="section-title">Challenges &amp; Opportunities</h2>
-    <p class="section-desc">Credible causal inference at this scale depends on having enough comparable untreated units to build a convincing synthetic counterfactual; 507 non-member cities and regencies made that feasible here, but the same approach would struggle in a setting with far fewer control units available. The biggest methodological risk is a confounder that shifts differently for treated versus control units right around the treatment date, which is exactly what the placebo tests are designed to catch. More broadly, the same GSCM approach generalizes well beyond smart cities: it's a practical way to evaluate almost any place-based policy where a randomized controlled trial simply isn't possible, which describes most real government programs.</p>
+    <p class="section-desc">Credible causal inference at this scale depends on having enough comparable untreated units to build a convincing synthetic counterfactual; 507 non-member cities and regencies made that feasible here, but the same approach would struggle in a setting with far fewer control units available. The biggest methodological risk is a confounder that shifts differently for treated versus control units right around the treatment date, which is exactly what the placebo tests are designed to catch. More broadly, the same GSCM approach generalizes well beyond smart cities: it's a practical way to evaluate almost any place-based policy where a randomized controlled trial simply isn't possible, which describes most real government programs. The same logic extends just as naturally to business decisions: a retailer opening a new store, or running a regional marketing campaign, can build a synthetic version of the treated market from other, unaffected markets to estimate the store's or campaign's actual lift, instead of needing a true randomized experiment it usually can't run.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">Further Reading</p>
+    <h2 class="section-title">On causal inference</h2>
+    <div class="project-links" style="flex-direction:column; gap:10px; align-items:flex-start;">
+      <a href="https://medium.com/data-science-at-microsoft/beginners-guide-to-causal-discovery-the-what-the-why-and-the-how-65182e97876f" target="_blank" rel="noopener" class="project-link">Beginner's Guide to Causal Discovery →</a>
+      <a href="https://medium.com/data-science-at-microsoft/causal-analysis-overview-causal-inference-versus-experimentation-versus-causal-discovery-d7c4ca99e3e4" target="_blank" rel="noopener" class="project-link">Causal Inference vs. Experimentation vs. Causal Discovery →</a>
+      <a href="https://towardsdatascience.com/what-is-causal-inference-48c57d848242/" target="_blank" rel="noopener" class="project-link">What Is Causal Inference? →</a>
+    </div>
   </section>
 
   <div style="margin-top:8px">
