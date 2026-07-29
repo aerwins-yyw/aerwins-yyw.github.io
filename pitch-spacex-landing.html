@@ -16,25 +16,39 @@
   <div class="page-header">
     <p class="page-header-eyebrow">Project Pitch</p>
     <h1 class="page-header-title">SpaceX Falcon 9 Landing Prediction</h1>
-    <p class="page-header-sub">Estimating the cost advantage SpaceX holds from reusing Falcon 9 first stages, for the IBM Data Science capstone's scenario of pricing a competing launch bid.</p>
+    <p class="page-header-sub">Predicting whether a Falcon 9 first stage will land successfully, for the IBM Data Science capstone's scenario of assessing the feasibility of a competing satellite-launch bid.</p>
+  </div>
+
+  <div style="display:flex; flex-direction:column; gap:16px; margin-bottom:8px;">
+    <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+      <img src="assets/pitch/spacex-landing/landing-gif.gif" width="100%" alt="Falcon 9 first stage landing" />
+    </div>
+    <div style="display:flex; gap:16px; flex-wrap:wrap;">
+      <div style="flex:1 1 260px; border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+        <img src="assets/pitch/spacex-landing/falcon9-launch.jpg" width="100%" alt="Falcon 9 launch" />
+      </div>
+      <div style="flex:1 1 260px; border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+        <img src="assets/pitch/spacex-landing/falcon9-latimes.jpg" width="100%" alt="Falcon 9 rocket on launch pad" />
+      </div>
+    </div>
   </div>
 
   <section class="section fade-in">
     <p class="section-label">01</p>
     <h2 class="section-title">Problem</h2>
-    <p class="section-desc">A typical Falcon 9 launch costs around $62 million, versus more than $165 million for other providers, largely because SpaceX reuses first-stage boosters instead of discarding them after every flight. For a competing launch provider (or anyone evaluating whether to bid against SpaceX for a satellite launch contract), knowing the probability that a given first stage will land successfully, and therefore be reusable, is directly tied to understanding and challenging that cost advantage.</p>
+    <p class="section-desc">Advances in space technology have transformed the commercial space industry, with companies like SpaceX leading the way in cost-effective space exploration. One of SpaceX's key innovations is the reusability of the Falcon 9 first-stage booster, which dramatically reduces the cost of space missions: a typical Falcon 9 launch costs around $62 million, versus more than $165 million for other providers, and the ability to successfully land and reuse the first stage is a crucial factor in those savings. This capstone project for the IBM Data Science program focuses on predicting the success of a Falcon 9 first-stage landing, information particularly valuable for competing aerospace companies evaluating the feasibility of bidding against SpaceX for commercial satellite launches.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">02</p>
     <h2 class="section-title">Solution / System Type</h2>
-    <p class="section-desc">A full data-science pipeline built for the IBM Data Science capstone: data collection from two independent sources, SQL-based exploratory analysis, geospatial analysis of launch sites, an interactive dashboard, and four classification models (logistic regression, SVM, decision tree, and KNN) trained to predict first-stage landing success or failure from launch features.</p>
+    <p class="section-desc">A full data-science pipeline built for the IBM Data Science capstone: data collection from two independent sources, SQL-based exploratory analysis, geospatial analysis of launch sites, an interactive dashboard, and four classification models, logistic regression, SVM, decision tree, and KNN, trained to predict first-stage landing success or failure from launch features.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">03</p>
     <h2 class="section-title">Process</h2>
-    <p class="section-desc">Launch records (flight number, date, booster version, payload mass, orbit, launch site, landing outcome) were collected from SpaceX's own REST API and cross-checked against an independently scraped Wikipedia table of Falcon 9 and Falcon Heavy launches, then wrangled into a binary success/fail label. Exploratory analysis combined SQL queries (for example, total payload delivered for NASA's Commercial Resupply missions) with an interactive Folium map of launch-site locations and success rates, plus a Plotly Dash dashboard for exploring payload, site, and outcome relationships. Four classifiers were then trained on standardized features with an 80/20 train-test split and hyperparameter tuning via grid search, and compared on the held-out test set.</p>
+    <p class="section-desc">Launch records (flight number, date, booster version, payload mass, orbit, launch site, landing outcome) were collected from SpaceX's own REST API and cross-checked against an independently scraped Wikipedia table of Falcon 9 and Falcon Heavy launches, then wrangled into a binary success/fail label. Exploratory analysis combined SQL queries (for example, total payload delivered for NASA's Commercial Resupply missions) with an interactive Folium map of launch-site locations and success rates, plus a Plotly Dash dashboard for exploring payload, site, and outcome relationships. Four classifiers were then trained on standardized features with an 80/20 train-test split and hyperparameter tuning via grid search, and compared on the held-out test set: logistic regression, a simple linear classifier for binary outcomes; SVM, which separates classes with an optimal hyperplane; decision tree, which learns split rules from the data; and KNN, which classifies by majority vote among neighboring points.</p>
   </section>
 
   <section class="section fade-in">
@@ -52,7 +66,7 @@
   <section class="section fade-in">
     <p class="section-label">06</p>
     <h2 class="section-title">Challenges &amp; Opportunities</h2>
-    <p class="section-desc">With roughly 100 historical launches to learn from, there's a real limited-data ceiling here, similar to the movie and wine-quality projects. Four very different classifier types converging on almost the same 83% accuracy is itself informative: it suggests the data's signal ceiling has been reached rather than that a smarter algorithm would meaningfully improve on it, so further gains would likely need new features (more granular payload or mission specs, for instance) rather than a different model, a useful negative result about where model choice stops mattering.</p>
+    <p class="section-desc">With roughly 100 historical launches to learn from, there's a real limited-data ceiling here. Four very different classifier types converging on almost the same 83% accuracy is itself informative: it suggests the data's signal ceiling has been reached rather than that a smarter algorithm would meaningfully improve on it, so further gains would likely need new features (more granular payload or mission specs, for instance) rather than a different model, a useful negative result about where model choice stops mattering.</p>
   </section>
 
   <div style="margin-top:8px">
