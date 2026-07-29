@@ -14,6 +14,7 @@
 <div class="page">
 
   <div class="page-header">
+    <a href="projects.html" class="project-link" style="margin-bottom:16px">← Back to Projects</a>
     <p class="page-header-eyebrow">Project Pitch</p>
     <h1 class="page-header-title">Smart City Policy Impact Modeling</h1>
     <p class="page-header-sub">Measuring whether the ASEAN Smart Cities Network causally improved urban development outcomes, not just correlated with them, using causal inference rather than a standard regression.</p>
@@ -25,20 +26,20 @@
     <p class="section-desc">As urbanization accelerates, ASEAN countries face increasingly complex urban governance challenges: traffic congestion, water scarcity, air pollution, growing social inequality, and infrastructure pressure.</p>
 
     <div style="display:flex; flex-direction:column; gap:16px; margin:8px 0 24px;">
-      <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+      <div style="border-radius:8px; border:1px solid var(--border); max-height:340px; overflow-y:auto; overflow-x:hidden;">
         <div class="flourish-embed flourish-table" data-src="visualisation/22491269"><noscript><img src="https://public.flourish.studio/visualisation/22491269/thumbnail" width="100%" alt="table visualization" /></noscript></div>
       </div>
-      <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+      <div style="border-radius:8px; border:1px solid var(--border); max-height:340px; overflow-y:auto; overflow-x:hidden;">
         <div class="flourish-embed flourish-table" data-src="visualisation/22500367"><noscript><img src="https://public.flourish.studio/visualisation/22500367/thumbnail" width="100%" alt="table visualization" /></noscript></div>
       </div>
-      <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
+      <div style="border-radius:8px; border:1px solid var(--border); max-height:340px; overflow-y:auto; overflow-x:hidden;">
         <div class="flourish-embed flourish-table" data-src="visualisation/22500218"><noscript><img src="https://public.flourish.studio/visualisation/22500218/thumbnail" width="100%" alt="table visualization" /></noscript></div>
       </div>
     </div>
 
     <p class="section-desc">In response, ASEAN member states launched the ASEAN Smart Cities Network (ASCN) in 2018 to promote sustainable urban development through technological innovation and governance reform. ASCN introduced the ASEAN Smart Cities Framework, focused on three strategic goals, economic competitiveness, quality of life, and environmental sustainability, while encouraging cities to formulate localized action plans. By 2025, ASCN had expanded to 34 member cities and implemented 108 projects across six key areas: civic participation, health and well-being, public safety, environmental quality, infrastructure, and industrial innovation.</p>
 
-    <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border); margin-bottom:8px;">
+    <div style="border-radius:8px; border:1px solid var(--border); margin-bottom:8px; max-height:340px; overflow-y:auto; overflow-x:hidden;">
       <div class="flourish-embed flourish-map" data-src="visualisation/19956500"><noscript><img src="https://public.flourish.studio/visualisation/19956500/thumbnail" width="100%" alt="map visualization" /></noscript></div>
     </div>
     <p class="section-note" style="font-size:11px">ASCN member cities, as of 2025.</p>
@@ -50,13 +51,13 @@
     <h2 class="section-title">Why causal inference, not correlation</h2>
     <p class="section-desc">Measuring whether the ASEAN Smart Cities Network causally improved urban development outcomes follows the same logic as any policy impact study: compare a treatment group against a control group that is as similar as possible in every respect except the treatment itself.</p>
 
-    <div class="features" style="margin-bottom:24px;">
-      <div class="feature-card">
+    <div class="features" style="margin-bottom:24px; grid-template-columns: repeat(2, 1fr);">
+      <div class="feature-card fade-in">
         <h3 class="feature-title">Natural Science</h3>
         <p class="feature-desc">A controlled experiment can hold every other variable fixed and change only the treatment, making the comparison clean by design.</p>
       </div>
-      <div class="feature-card">
-        <h3 class="feature-title">Social Science &amp; Public Policy</h3>
+      <div class="feature-card fade-in" style="transition-delay:.12s">
+        <h3 class="feature-title">Social Science</h3>
         <p class="feature-desc">Randomly assigning the treatment, the way a randomized controlled trial does, is how social science approximates the same clean comparison. But at the scale of a public policy like a smart-city network, finding or creating truly comparable untreated cities to randomize against is difficult, if not impossible.</p>
       </div>
     </div>
@@ -149,18 +150,14 @@
   </section>
 
   <section class="section fade-in">
-    <p class="section-label">Further Reading</p>
-    <h2 class="section-title">On causal inference</h2>
+    <p class="section-label">07</p>
+    <h2 class="section-title">Further Reading</h2>
     <div class="project-links" style="flex-direction:column; gap:10px; align-items:flex-start;">
-      <a href="https://medium.com/data-science-at-microsoft/beginners-guide-to-causal-discovery-the-what-the-why-and-the-how-65182e97876f" target="_blank" rel="noopener" class="project-link">Beginner's Guide to Causal Discovery →</a>
-      <a href="https://medium.com/data-science-at-microsoft/causal-analysis-overview-causal-inference-versus-experimentation-versus-causal-discovery-d7c4ca99e3e4" target="_blank" rel="noopener" class="project-link">Causal Inference vs. Experimentation vs. Causal Discovery →</a>
-      <a href="https://towardsdatascience.com/what-is-causal-inference-48c57d848242/" target="_blank" rel="noopener" class="project-link">What Is Causal Inference? →</a>
+      <a href="https://medium.com/data-science-at-microsoft/beginners-guide-to-causal-discovery-the-what-the-why-and-the-how-65182e97876f" target="_blank" rel="noopener" class="project-link" style="color:var(--text)">Beginner's Guide to Causal Discovery →</a>
+      <a href="https://medium.com/data-science-at-microsoft/causal-analysis-overview-causal-inference-versus-experimentation-versus-causal-discovery-d7c4ca99e3e4" target="_blank" rel="noopener" class="project-link" style="color:var(--text)">Causal Inference vs. Experimentation vs. Causal Discovery →</a>
+      <a href="https://towardsdatascience.com/what-is-causal-inference-48c57d848242/" target="_blank" rel="noopener" class="project-link" style="color:var(--text)">What Is Causal Inference? →</a>
     </div>
   </section>
-
-  <div style="margin-top:8px">
-    <a href="projects.html" class="project-link">← Back to Projects</a>
-  </div>
 
 </div>
 
