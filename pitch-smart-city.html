@@ -7,17 +7,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
 
 <div class="page">
 
   <div class="page-header">
-    <a href="projects.html" class="project-link" style="margin-bottom:16px">← Back to Projects</a>
-    <p class="page-header-eyebrow">Project Pitch</p>
+    <div class="page-header-row">
+      <div>
+        <p class="page-header-eyebrow">Project Pitch</p>
     <h1 class="page-header-title">Smart City Policy Impact Modeling</h1>
     <p class="page-header-sub">Measuring whether the ASEAN Smart Cities Network causally improved urban development outcomes, not just correlated with them, using causal inference rather than a standard regression.</p>
+      </div>
+      <a href="projects.html" class="project-link">← Back to Projects</a>
+    </div>
   </div>
 
   <section class="section fade-in">
@@ -26,20 +30,20 @@
     <p class="section-desc">As urbanization accelerates, ASEAN countries face increasingly complex urban governance challenges: traffic congestion, water scarcity, air pollution, growing social inequality, and infrastructure pressure.</p>
 
     <div style="display:flex; flex-direction:column; gap:16px; margin:8px 0 24px;">
-      <div style="border-radius:8px; border:1px solid var(--border); max-height:340px; overflow-y:auto; overflow-x:hidden;">
+      <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
         <div class="flourish-embed flourish-table" data-src="visualisation/22491269"><noscript><img src="https://public.flourish.studio/visualisation/22491269/thumbnail" width="100%" alt="table visualization" /></noscript></div>
       </div>
-      <div style="border-radius:8px; border:1px solid var(--border); max-height:340px; overflow-y:auto; overflow-x:hidden;">
+      <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
         <div class="flourish-embed flourish-table" data-src="visualisation/22500367"><noscript><img src="https://public.flourish.studio/visualisation/22500367/thumbnail" width="100%" alt="table visualization" /></noscript></div>
       </div>
-      <div style="border-radius:8px; border:1px solid var(--border); max-height:340px; overflow-y:auto; overflow-x:hidden;">
+      <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border);">
         <div class="flourish-embed flourish-table" data-src="visualisation/22500218"><noscript><img src="https://public.flourish.studio/visualisation/22500218/thumbnail" width="100%" alt="table visualization" /></noscript></div>
       </div>
     </div>
 
     <p class="section-desc">In response, ASEAN member states launched the ASEAN Smart Cities Network (ASCN) in 2018 to promote sustainable urban development through technological innovation and governance reform. ASCN introduced the ASEAN Smart Cities Framework, focused on three strategic goals, economic competitiveness, quality of life, and environmental sustainability, while encouraging cities to formulate localized action plans. By 2025, ASCN had expanded to 34 member cities and implemented 108 projects across six key areas: civic participation, health and well-being, public safety, environmental quality, infrastructure, and industrial innovation.</p>
 
-    <div style="border-radius:8px; border:1px solid var(--border); margin-bottom:8px; max-height:340px; overflow-y:auto; overflow-x:hidden;">
+    <div style="border-radius:8px; overflow:hidden; border:1px solid var(--border); margin-bottom:8px;">
       <div class="flourish-embed flourish-map" data-src="visualisation/19956500"><noscript><img src="https://public.flourish.studio/visualisation/19956500/thumbnail" width="100%" alt="map visualization" /></noscript></div>
     </div>
     <p class="section-note" style="font-size:11px">ASCN member cities, as of 2025.</p>
@@ -158,6 +162,10 @@
       <a href="https://towardsdatascience.com/what-is-causal-inference-48c57d848242/" target="_blank" rel="noopener" class="project-link" style="color:var(--text)">What Is Causal Inference? →</a>
     </div>
   </section>
+
+  <div class="page-footer-nav">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
 
 </div>
 
