@@ -7,17 +7,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
 
 <div class="page">
 
   <div class="page-header">
-    <a href="projects.html" class="project-link" style="margin-bottom:16px">← Back to Projects</a>
-    <p class="page-header-eyebrow">Project Pitch</p>
-    <h1 class="page-header-title">2024 Indonesia Regional Election Electability Prediction</h1>
-    <p class="page-header-sub">Predicting the win probability of 1,553 candidates across all 545 races in Indonesia's 2024 simultaneous regional elections for Kompas R&amp;D, at a scale with too few historical elections to train on directly.</p>
+    <div class="page-header-row">
+      <div>
+        <p class="page-header-eyebrow">Project Pitch</p>
+        <h1 class="page-header-title">2024 Indonesia Regional Election Electability Prediction</h1>
+        <p class="page-header-sub">Predicting the win probability of 1,553 candidates across all 545 races in Indonesia's 2024 simultaneous regional elections for Kompas R&amp;D, at a scale with too few historical elections to train on directly.</p>
+      </div>
+      <a href="projects.html" class="project-link">← Back to Projects</a>
+    </div>
   </div>
 
   <div style="display:flex; flex-direction:column; gap:16px; margin-bottom:8px;">
@@ -64,6 +68,10 @@
     <h2 class="section-title">Challenges &amp; Opportunities</h2>
     <p class="section-desc">The central challenge throughout was data scarcity: unlike election systems with decades of granular, precinct-level historical data, Indonesia's regional elections don't have nearly enough past cycles for a model to learn reliable patterns on their own, which is exactly why synthetic augmentation carried real weight here rather than being a nice-to-have. Framing the problem as a discrete choice with a softmax normalization, rather than scoring each candidate in isolation, is what keeps predictions coherent at the level that actually matters: who wins a given race, not just who looks individually electable.</p>
   </section>
+
+  <div class="page-footer-nav">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
 
 </div>
 

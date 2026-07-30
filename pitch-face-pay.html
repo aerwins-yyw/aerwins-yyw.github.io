@@ -7,17 +7,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
 
 <div class="page">
 
   <div class="page-header">
-    <a href="projects.html" class="project-link" style="margin-bottom:16px">← Back to Projects</a>
-    <p class="page-header-eyebrow">Project Pitch</p>
-    <h1 class="page-header-title">Face-Pay: Computer-Vision Payment Kiosk</h1>
-    <p class="page-header-sub">A face-payment wallet prototype for a venture targeting mall food-court payments, built in collaboration with a nutritionist.</p>
+    <div class="page-header-row">
+      <div>
+        <p class="page-header-eyebrow">Project Pitch</p>
+        <h1 class="page-header-title">Face-Pay: Computer-Vision Payment Kiosk</h1>
+        <p class="page-header-sub">A face-payment wallet prototype for a venture targeting mall food-court payments, built in collaboration with a nutritionist.</p>
+      </div>
+      <a href="projects.html" class="project-link">← Back to Projects</a>
+    </div>
   </div>
 
   <section class="section fade-in">
@@ -55,6 +59,10 @@
     <h2 class="section-title">Challenges &amp; Opportunities</h2>
     <p class="section-desc">Key open work includes hardening the system for concurrent, multi-kiosk use (today's design assumes a single kiosk talking to one backend), integrating a real payment gateway in place of the current simulated top-up, and building out biometric data consent and retention handling before any real user's face is enrolled in production. The liveness ensemble is a deliberate, accuracy-driven choice rather than an oversight, so any future push to simplify it down to one model would trade away the accuracy it was chosen for.</p>
   </section>
+
+  <div class="page-footer-nav">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
 
 </div>
 

@@ -7,17 +7,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
 
 <div class="page">
 
   <div class="page-header">
-    <a href="projects.html" class="project-link" style="margin-bottom:16px">← Back to Projects</a>
-    <p class="page-header-eyebrow">Project Pitch</p>
-    <h1 class="page-header-title">SpaceX Falcon 9 Landing Prediction</h1>
-    <p class="page-header-sub">Predicting whether a Falcon 9 first stage will land successfully, for the IBM Data Science capstone's scenario of assessing the feasibility of a competing satellite-launch bid.</p>
+    <div class="page-header-row">
+      <div>
+        <p class="page-header-eyebrow">Project Pitch</p>
+        <h1 class="page-header-title">SpaceX Falcon 9 Landing Prediction</h1>
+        <p class="page-header-sub">Predicting whether a Falcon 9 first stage will land successfully, for the IBM Data Science capstone's scenario of assessing the feasibility of a competing satellite-launch bid.</p>
+      </div>
+      <a href="projects.html" class="project-link">← Back to Projects</a>
+    </div>
   </div>
 
   <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin-top:24px; margin-bottom:8px;">
@@ -67,6 +71,10 @@
     <h2 class="section-title">Challenges &amp; Opportunities</h2>
     <p class="section-desc">With roughly 100 historical launches to learn from, there's a real limited-data ceiling here. Four very different classifier types converging on almost the same 83% accuracy is itself informative: it suggests the data's signal ceiling has been reached rather than that a smarter algorithm would meaningfully improve on it, so further gains would likely need new features (more granular payload or mission specs, for instance) rather than a different model, a useful negative result about where model choice stops mattering.</p>
   </section>
+
+  <div class="page-footer-nav">
+    <a href="projects.html" class="project-link">← Back to Projects</a>
+  </div>
 
 </div>
 
