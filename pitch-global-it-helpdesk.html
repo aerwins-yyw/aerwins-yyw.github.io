@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global IT Helpdesk — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=12" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <div class="page-header-row">
+      <div>
+        <p class="page-header-eyebrow" data-en="Project Details" data-zh="项目详情" data-id="Detail Proyek" data-fr="Détails du projet">Project Details</p>
+        <h1 class="page-header-title" data-en="Global IT Helpdesk" data-zh="全球 IT 服务台" data-id="Global IT Helpdesk" data-fr="Helpdesk informatique mondial">Global IT Helpdesk</h1>
+        <p class="page-header-sub" data-en="One place for employees in five countries to report IT problems, built on the open-source helpdesk GLPI and connected to Feishu." data-zh="让五个国家的员工在同一处提交 IT 问题的平台，基于开源服务台系统 GLPI 搭建，并与飞书打通。" data-id="Satu tempat bagi karyawan di lima negara untuk melaporkan masalah IT, dibangun di atas helpdesk open source GLPI dan terhubung dengan Feishu." data-fr="Un point unique où les employés de cinq pays signalent leurs problèmes informatiques, bâti sur le helpdesk open source GLPI et relié à Feishu.">One place for employees in five countries to report IT problems, built on the open-source helpdesk GLPI and connected to Feishu.</p>
+      </div>
+      <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
+    </div>
+  </div>
+
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title" data-en="The problem" data-zh="问题" data-id="Masalah" data-fr="Le problème">The problem</h2>
+    <p class="section-desc" data-en="IT requests from offices in the US, China, Japan, Germany, and Singapore arrived through chat, email, and forms, in several languages. They were hard to track, and SAP change requests were managed separately in Feishu." data-zh="来自美国、中国、日本、德国和新加坡办公室的 IT 请求通过聊天、邮件和表单以多种语言提交，难以跟踪；SAP 变更需求则在飞书中单独管理。" data-id="Permintaan IT dari kantor di AS, Tiongkok, Jepang, Jerman, dan Singapura datang lewat chat, email, dan formulir dalam beberapa bahasa. Sulit dilacak, dan permintaan perubahan SAP dikelola terpisah di Feishu." data-fr="Les demandes IT des bureaux des États-Unis, de Chine, du Japon, d&#x27;Allemagne et de Singapour arrivaient par chat, e-mail et formulaires, en plusieurs langues. Elles étaient difficiles à suivre, et les demandes de modification SAP étaient gérées à part dans Feishu.">IT requests from offices in the US, China, Japan, Germany, and Singapore arrived through chat, email, and forms, in several languages. They were hard to track, and SAP change requests were managed separately in Feishu.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title" data-en="What I built" data-zh="我的方案" data-id="Yang saya buat" data-fr="Ce que j&#x27;ai réalisé">What I built</h2>
+    <p class="section-desc" data-en="I set up GLPI 11 for the whole group and built the custom parts around it:" data-zh="我为整个集团部署了 GLPI 11，并围绕它开发了定制功能：" data-id="Saya menyiapkan GLPI 11 untuk seluruh grup dan membangun bagian kustom di sekitarnya:" data-fr="J&#x27;ai déployé GLPI 11 pour tout le groupe et développé les éléments sur mesure autour :">I set up GLPI 11 for the whole group and built the custom parts around it:</p>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="Dashboards for tickets, software licenses, hardware, and staff, in Chinese and English." data-zh="工单、软件许可证、硬件与人员数据看板，支持中英文。" data-id="Dasbor untuk tiket, lisensi perangkat lunak, perangkat keras, dan staf, dalam bahasa Mandarin dan Inggris." data-fr="Des tableaux de bord pour les tickets, les licences logicielles, le matériel et le personnel, en chinois et en anglais.">Dashboards for tickets, software licenses, hardware, and staff, in Chinese and English.</li>
+      <li data-en="Bulk Excel import of hardware and software, with a duplicate check and automatic rollback if anything fails." data-zh="硬件与软件的 Excel 批量导入，带重复数据检查，出错时自动回滚。" data-id="Impor massal perangkat keras dan lunak dari Excel, dengan pemeriksaan duplikat dan pembatalan otomatis bila ada yang gagal." data-fr="L&#x27;import Excel en masse du matériel et des logiciels, avec détection des doublons et annulation automatique en cas d&#x27;échec.">Bulk Excel import of hardware and software, with a duplicate check and automatic rollback if anything fails.</li>
+      <li data-en="Two-way sync with Feishu: tickets submitted through Feishu forms arrive in GLPI, and SAP change requests, status updates, comments, and attachments flow back to the Feishu register." data-zh="与飞书双向同步：通过飞书表单提交的工单进入 GLPI；SAP 变更需求的状态、沟通记录与附件同步回飞书需求登记表。" data-id="Sinkronisasi dua arah dengan Feishu: tiket dari formulir Feishu masuk ke GLPI, sementara permintaan perubahan SAP beserta status, komentar, dan lampirannya kembali ke register Feishu." data-fr="Une synchronisation bidirectionnelle avec Feishu : les tickets soumis par formulaire Feishu arrivent dans GLPI, et les demandes SAP, leurs statuts, commentaires et pièces jointes repartent vers le registre Feishu.">Two-way sync with Feishu: tickets submitted through Feishu forms arrive in GLPI, and SAP change requests, status updates, comments, and attachments flow back to the Feishu register.</li>
+      <li data-en="Ticket classification by SAP module and request type, so reports separate system errors, change requests, and access requests." data-zh="按 SAP 模块与需求类型对工单分类，使报表能区分系统问题、变更需求与权限申请。" data-id="Klasifikasi tiket berdasarkan modul SAP dan jenis permintaan, sehingga laporan memisahkan galat sistem, permintaan perubahan, dan permintaan akses." data-fr="Le classement des tickets par module SAP et par type de demande, pour distinguer erreurs système, demandes de modification et demandes d&#x27;accès.">Ticket classification by SAP module and request type, so reports separate system errors, change requests, and access requests.</li>
+      <li data-en="Import of historical tickets from earlier systems, checked first with a dry run." data-zh="从旧系统导入历史工单，正式导入前先进行试运行校验。" data-id="Impor tiket historis dari sistem lama, diperiksa dulu dengan uji coba (dry run)." data-fr="L&#x27;import des tickets historiques des anciens systèmes, vérifié d&#x27;abord par une simulation.">Import of historical tickets from earlier systems, checked first with a dry run.</li>
+    </ul>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title" data-en="How it works" data-zh="工作原理" data-id="Cara kerjanya" data-fr="Comment ça marche">How it works</h2>
+    <ol style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="An employee reports a problem on the helpdesk website or through a Feishu form." data-zh="员工在服务台网站或通过飞书表单提交问题。" data-id="Karyawan melaporkan masalah di situs helpdesk atau lewat formulir Feishu." data-fr="Un employé signale un problème sur le site du helpdesk ou via un formulaire Feishu.">An employee reports a problem on the helpdesk website or through a Feishu form.</li>
+      <li data-en="GLPI creates a ticket for the right company and category." data-zh="GLPI 为对应公司和类别创建工单。" data-id="GLPI membuat tiket untuk perusahaan dan kategori yang tepat." data-fr="GLPI crée un ticket pour la bonne société et la bonne catégorie.">GLPI creates a ticket for the right company and category.</li>
+      <li data-en="IT staff handle it in GLPI. For SAP change requests, every update is mirrored to the Feishu register." data-zh="IT 人员在 GLPI 中处理工单；对于 SAP 变更需求，每次更新都会同步到飞书需求登记表。" data-id="Staf IT menanganinya di GLPI. Untuk permintaan perubahan SAP, setiap pembaruan disalin ke register Feishu." data-fr="L&#x27;équipe IT le traite dans GLPI. Pour les demandes de modification SAP, chaque mise à jour est répercutée dans le registre Feishu.">IT staff handle it in GLPI. For SAP change requests, every update is mirrored to the Feishu register.</li>
+      <li data-en="Managers follow progress on the dashboards, and the Plumino AI assistant can answer questions about the same data." data-zh="管理者通过数据看板跟踪进度，Plumino AI 助手也能基于同一数据回答问题。" data-id="Manajer memantau kemajuan lewat dasbor, dan asisten Plumino AI dapat menjawab pertanyaan dari data yang sama." data-fr="Les responsables suivent l&#x27;avancement sur les tableaux de bord, et l&#x27;assistant Plumino AI répond aux questions sur les mêmes données.">Managers follow progress on the dashboards, and the Plumino AI assistant can answer questions about the same data.</li>
+    </ol>
+    <p class="section-desc" data-en="The AI assistant that works with this data is described on its own page." data-zh="使用这些数据的 AI 助手另有专页介绍。" data-id="Asisten AI yang memakai data ini dijelaskan di halaman tersendiri." data-fr="L&#x27;assistant IA qui exploite ces données est présenté sur sa propre page.">The AI assistant that works with this data is described on its own page.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title" data-en="Technology" data-zh="技术栈" data-id="Teknologi" data-fr="Technologies">Technology</h2>
+    <div class="project-tags" style="margin-bottom:20px">
+      <span class="tag">GLPI 11</span>
+      <span class="tag">PHP</span>
+      <span class="tag">MySQL</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">REST API</span>
+      <span class="tag">Feishu Open Platform</span>
+      <span class="tag">Python</span>
+      <span class="tag">Apache</span>
+      <span class="tag">Ubuntu</span>
+      <span class="tag">AWS EC2</span>
+    </div>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title" data-en="The result" data-zh="成果" data-id="Hasil" data-fr="Le résultat">The result</h2>
+    <p class="section-desc" data-en="One helpdesk now serves offices in five countries. IT requests, SAP change requests, and IT assets are tracked in one system, and the same data feeds both the dashboards and the AI assistant." data-zh="一个服务台现已覆盖五个国家的办公室。IT 请求、SAP 变更需求与 IT 资产在同一系统中管理，同一份数据同时支撑数据看板与 AI 助手。" data-id="Kini satu helpdesk melayani kantor di lima negara. Permintaan IT, permintaan perubahan SAP, dan aset IT dilacak dalam satu sistem, dan data yang sama dipakai oleh dasbor maupun asisten AI." data-fr="Un seul helpdesk sert désormais les bureaux de cinq pays. Demandes IT, demandes de modification SAP et actifs informatiques sont suivis dans un même système, dont les données alimentent à la fois les tableaux de bord et l&#x27;assistant IA.">One helpdesk now serves offices in five countries. IT requests, SAP change requests, and IT assets are tracked in one system, and the same data feeds both the dashboards and the AI assistant.</p>
+  </section>
+
+  <div class="page-footer-nav">
+    <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

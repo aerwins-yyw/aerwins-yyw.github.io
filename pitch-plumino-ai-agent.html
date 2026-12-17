@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plumino AI: Multi-Agent Assistant — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=12" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <div class="page-header-row">
+      <div>
+        <p class="page-header-eyebrow" data-en="Project Details" data-zh="项目详情" data-id="Detail Proyek" data-fr="Détails du projet">Project Details</p>
+        <h1 class="page-header-title" data-en="Plumino AI: Multi-Agent Assistant" data-zh="Plumino AI：多智能体助手" data-id="Plumino AI: Asisten Multi-Agen" data-fr="Plumino AI : assistant multi-agents">Plumino AI: Multi-Agent Assistant</h1>
+        <p class="page-header-sub" data-en="An AI assistant inside Feishu that answers IT and SAP questions for employees of Plumino, a Meihua Group subsidiary. It started as a single agent and is now a team of specialist agents led by a supervisor." data-zh="一款运行在飞书中的 AI 助手，为梅花集团子公司 Plumino 的员工解答 IT 与 SAP 问题。它最初是单一 Agent，现已升级为由主管 Agent 统一调度的专家 Agent 团队。" data-id="Asisten AI di dalam Feishu yang menjawab pertanyaan IT dan SAP bagi karyawan Plumino, anak perusahaan Meihua Group. Awalnya satu agen, kini menjadi tim agen spesialis yang dipimpin agen supervisor." data-fr="Un assistant IA intégré à Feishu qui répond aux questions IT et SAP des employés de Plumino, filiale de Meihua Group. D&#x27;abord un agent unique, c&#x27;est désormais une équipe d&#x27;agents spécialisés dirigée par un superviseur.">An AI assistant inside Feishu that answers IT and SAP questions for employees of Plumino, a Meihua Group subsidiary. It started as a single agent and is now a team of specialist agents led by a supervisor.</p>
+      </div>
+      <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
+    </div>
+  </div>
+
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title" data-en="The problem" data-zh="问题" data-id="Masalah" data-fr="Le problème">The problem</h2>
+    <p class="section-desc" data-en="IT and SAP information lived in two places: the GLPI helpdesk and a separate requirement register in Feishu. A simple question such as &quot;how many SAP change requests are still open?&quot; meant exporting both and cross-checking them by hand." data-zh="IT 与 SAP 信息分散在两处：GLPI 服务台，以及飞书中单独的需求登记表。即使是“还有多少 SAP 变更需求未完成？”这样简单的问题，也需要分别导出两边数据并手工核对。" data-id="Informasi IT dan SAP tersebar di dua tempat: helpdesk GLPI dan register kebutuhan terpisah di Feishu. Pertanyaan sederhana seperti &quot;berapa permintaan perubahan SAP yang masih terbuka?&quot; berarti harus mengekspor keduanya dan mencocokkannya secara manual." data-fr="Les informations IT et SAP étaient dispersées entre le helpdesk GLPI et un registre des demandes distinct dans Feishu. Une simple question comme « combien de demandes de modification SAP restent ouvertes ? » obligeait à exporter les deux et à les recouper à la main.">IT and SAP information lived in two places: the GLPI helpdesk and a separate requirement register in Feishu. A simple question such as "how many SAP change requests are still open?" meant exporting both and cross-checking them by hand.</p>
+    <p class="section-desc" data-en="A single AI agent with many tools also became harder to control as the tools grew: one prompt had to cover data questions, ticket creation, documents, and general research." data-zh="随着工具不断增加，单一 AI Agent 也越来越难以控制：一个提示词要同时处理数据查询、建单、文档和一般性调研。" data-id="Satu agen AI dengan banyak tool juga makin sulit dikendalikan seiring bertambahnya tool: satu prompt harus menangani pertanyaan data, pembuatan tiket, dokumen, dan riset umum." data-fr="Un agent unique doté de nombreux outils devenait aussi plus difficile à maîtriser : un seul prompt devait couvrir les questions de données, la création de tickets, les documents et la recherche générale.">A single AI agent with many tools also became harder to control as the tools grew: one prompt had to cover data questions, ticket creation, documents, and general research.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title" data-en="What I built" data-zh="我的方案" data-id="Yang saya buat" data-fr="Ce que j&#x27;ai réalisé">What I built</h2>
+    <p class="section-desc" data-en="Version 1 (live): a single AI agent in Feishu. Employees can chat with it privately or mention it in group chats, ask it to read PDF, Word, Excel files and images, get ticket statistics with charts, and have it draft IT tickets that are created only after they confirm." data-zh="第一版（已上线）：飞书中的单 Agent 助手。员工可私聊或在群聊中@它，让它解读 PDF、Word、Excel 文件和图片，获取带图表的工单统计，并由它起草 IT 工单——员工确认后才会正式创建。" data-id="Versi 1 (berjalan): satu agen AI di Feishu. Karyawan bisa mengobrol secara pribadi atau menyebutnya di grup, memintanya membaca berkas PDF, Word, Excel dan gambar, melihat statistik tiket beserta grafik, serta membuat draf tiket IT yang baru dibuat setelah mereka konfirmasi." data-fr="Version 1 (en service) : un agent IA unique dans Feishu. Les employés lui écrivent en privé ou le mentionnent dans un groupe, lui font lire des PDF, des fichiers Word et Excel ou des images, obtiennent des statistiques de tickets avec graphiques et lui font rédiger des tickets IT, créés seulement après leur confirmation.">Version 1 (live): a single AI agent in Feishu. Employees can chat with it privately or mention it in group chats, ask it to read PDF, Word, Excel files and images, get ticket statistics with charts, and have it draft IT tickets that are created only after they confirm.</p>
+    <p class="section-desc" data-en="Version 2 (internal pilot): a multi-agent system. A supervisor agent reads each request and hands it to the right specialist agent. Each specialist is a fixed workflow with its own model, API key, and limits, so it can only do its own job." data-zh="第二版（内部试点）：多智能体系统。主管 Agent 读取每个请求，并将其交给合适的专家 Agent。每个专家 Agent 都是固定的工作流，拥有独立的模型、API 密钥和调用上限，只能完成自己的任务。" data-id="Versi 2 (uji coba internal): sistem multi-agen. Agen supervisor membaca setiap permintaan dan menyerahkannya ke agen spesialis yang tepat. Setiap spesialis adalah alur kerja tetap dengan model, API key, dan batasnya sendiri, sehingga hanya bisa mengerjakan tugasnya." data-fr="Version 2 (pilote interne) : un système multi-agents. Un agent superviseur lit chaque demande et la confie au bon agent spécialisé. Chaque spécialiste est un workflow fixe, avec son propre modèle, sa clé d&#x27;API et ses limites : il ne peut faire que son travail.">Version 2 (internal pilot): a multi-agent system. A supervisor agent reads each request and hands it to the right specialist agent. Each specialist is a fixed workflow with its own model, API key, and limits, so it can only do its own job.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title" data-en="The agents" data-zh="各个 Agent" data-id="Para agen" data-fr="Les agents">The agents</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="Supervisor: decides which specialist should handle a request, or asks the employee to clarify. It never answers business questions itself." data-zh="主管 Agent：决定由哪个专家 Agent 处理请求，或请员工补充说明；它本身从不直接回答业务问题。" data-id="Supervisor: memutuskan spesialis mana yang menangani permintaan, atau meminta karyawan memperjelas. Ia tidak pernah menjawab pertanyaan bisnis sendiri." data-fr="Superviseur : décide quel spécialiste traite la demande, ou demande une précision à l&#x27;employé. Il ne répond jamais lui-même aux questions métier.">Supervisor: decides which specialist should handle a request, or asks the employee to clarify. It never answers business questions itself.</li>
+      <li data-en="IT data: answers questions about ticket totals and open requests, and cross-checks SAP requirement tickets against the Feishu register." data-zh="IT 数据 Agent：回答工单总量与未完成请求等问题，并将 SAP 需求工单与飞书需求登记表交叉核对。" data-id="Data IT: menjawab pertanyaan tentang jumlah tiket dan permintaan yang masih terbuka, serta mencocokkan tiket kebutuhan SAP dengan register di Feishu." data-fr="Données IT : répond aux questions sur le nombre de tickets et les demandes ouvertes, et recoupe les tickets de demandes SAP avec le registre Feishu.">IT data: answers questions about ticket totals and open requests, and cross-checks SAP requirement tickets against the Feishu register.</li>
+      <li data-en="IT service: turns a problem description into a ticket draft that the employee confirms with one click." data-zh="IT 服务 Agent：把问题描述整理成工单草稿，员工一键确认即可。" data-id="Layanan IT: mengubah deskripsi masalah menjadi draf tiket yang dikonfirmasi karyawan dengan satu klik." data-fr="Service IT : transforme la description d&#x27;un problème en brouillon de ticket que l&#x27;employé confirme d&#x27;un clic.">IT service: turns a problem description into a ticket draft that the employee confirms with one click.</li>
+      <li data-en="Knowledge: returns links to official company forms and documents, only from an approved list." data-zh="知识库 Agent：仅从经审批的清单中返回公司官方表单与文档链接。" data-id="Pengetahuan: memberikan tautan ke formulir dan dokumen resmi perusahaan, hanya dari daftar yang disetujui." data-fr="Connaissances : fournit des liens vers les formulaires et documents officiels de l&#x27;entreprise, uniquement depuis une liste approuvée.">Knowledge: returns links to official company forms and documents, only from an approved list.</li>
+      <li data-en="Web research: searches the public web and must cite its sources. No internal data is ever sent to it." data-zh="联网研究 Agent：检索公开网络信息并必须注明来源；任何内部数据都不会发送给它。" data-id="Riset web: mencari di web publik dan wajib mencantumkan sumber. Tidak ada data internal yang dikirim kepadanya." data-fr="Recherche web : cherche sur le web public et doit citer ses sources. Aucune donnée interne ne lui est transmise.">Web research: searches the public web and must cite its sources. No internal data is ever sent to it.</li>
+      <li data-en="Planned: an SAP agent and a production-order agent. They are already registered in the system but switched off." data-zh="规划中：SAP Agent 与生产订单 Agent。它们已在系统中登记，但尚未启用。" data-id="Direncanakan: agen SAP dan agen order produksi. Keduanya sudah terdaftar di sistem tetapi belum diaktifkan." data-fr="Prévus : un agent SAP et un agent des ordres de production, déjà enregistrés dans le système mais désactivés.">Planned: an SAP agent and a production-order agent. They are already registered in the system but switched off.</li>
+    </ul>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title" data-en="How a request flows" data-zh="请求处理流程" data-id="Alur sebuah permintaan" data-fr="Le parcours d&#x27;une demande">How a request flows</h2>
+    <ol style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="An employee sends a message in Feishu." data-zh="员工在飞书中发送消息。" data-id="Karyawan mengirim pesan di Feishu." data-fr="Un employé envoie un message dans Feishu.">An employee sends a message in Feishu.</li>
+      <li data-en="The code, not the AI, checks who the employee is and which data they may see." data-zh="由代码（而不是 AI）核实员工身份及其可查看的数据范围。" data-id="Kode, bukan AI, memeriksa siapa karyawan tersebut dan data apa yang boleh ia lihat." data-fr="Le code, et non l&#x27;IA, vérifie l&#x27;identité de l&#x27;employé et les données auxquelles il a droit.">The code, not the AI, checks who the employee is and which data they may see.</li>
+      <li data-en="The supervisor returns exactly one route in a fixed JSON format. Anything else is rejected." data-zh="主管 Agent 以固定 JSON 格式返回唯一的路由结果，其他任何输出都会被拒绝。" data-id="Supervisor mengembalikan tepat satu rute dalam format JSON tetap. Selain itu akan ditolak." data-fr="Le superviseur renvoie une seule route, dans un format JSON fixe. Toute autre réponse est rejetée.">The supervisor returns exactly one route in a fixed JSON format. Anything else is rejected.</li>
+      <li data-en="The specialist runs its workflow step by step. For example, the IT data agent fetches tickets, checks that the list is complete and in scope, compares it with the Feishu register, then re-checks its own report." data-zh="专家 Agent 逐步执行其工作流。例如，IT 数据 Agent 会获取工单、检查数据是否完整且在授权范围内、与飞书需求表比对，最后复核自己的报告。" data-id="Spesialis menjalankan alur kerjanya selangkah demi selangkah. Misalnya, agen data IT mengambil tiket, memastikan daftarnya lengkap dan sesuai cakupan, membandingkannya dengan register Feishu, lalu memeriksa ulang laporannya sendiri." data-fr="Le spécialiste déroule son workflow étape par étape. Par exemple, l&#x27;agent données IT récupère les tickets, vérifie que la liste est complète et dans le périmètre, la compare au registre Feishu, puis revérifie son propre rapport.">The specialist runs its workflow step by step. For example, the IT data agent fetches tickets, checks that the list is complete and in scope, compares it with the Feishu register, then re-checks its own report.</li>
+      <li data-en="The answer goes back to the employee. If a ticket was drafted, nothing is created until they click Confirm." data-zh="答案返回给员工。如果起草了工单，员工点击“确认”之前不会创建任何工单。" data-id="Jawaban dikirim kembali ke karyawan. Jika ada draf tiket, tidak ada yang dibuat sebelum ia menekan Konfirmasi." data-fr="La réponse revient à l&#x27;employé. Si un ticket a été rédigé, rien n&#x27;est créé avant qu&#x27;il clique sur Confirmer.">The answer goes back to the employee. If a ticket was drafted, nothing is created until they click Confirm.</li>
+    </ol>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title" data-en="Safety and testing" data-zh="安全与测试" data-id="Keamanan dan pengujian" data-fr="Sécurité et tests">Safety and testing</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="Permissions are enforced in code, so a cleverly worded message cannot talk the AI into showing data the employee may not see." data-zh="权限由代码强制执行，因此即使消息措辞巧妙，也无法诱导 AI 展示员工无权查看的数据。" data-id="Izin ditegakkan di dalam kode, sehingga pesan yang dirangkai dengan cerdik pun tidak bisa membujuk AI menampilkan data yang tidak boleh dilihat karyawan." data-fr="Les droits sont appliqués dans le code : un message habilement formulé ne peut pas convaincre l&#x27;IA de montrer des données interdites à l&#x27;employé.">Permissions are enforced in code, so a cleverly worded message cannot talk the AI into showing data the employee may not see.</li>
+      <li data-en="Files and retrieved records are treated as untrusted data, never as instructions." data-zh="文件与检索到的记录一律视为不可信数据，绝不作为指令执行。" data-id="Berkas dan data yang diambil diperlakukan sebagai data yang tidak tepercaya, bukan sebagai instruksi." data-fr="Les fichiers et les enregistrements récupérés sont traités comme des données non fiables, jamais comme des instructions.">Files and retrieved records are treated as untrusted data, never as instructions.</li>
+      <li data-en="Every step is traced with OpenTelemetry: which agent ran, how long it took, and how many tokens it used. Message content is not stored in the traces." data-zh="使用 OpenTelemetry 追踪每个步骤：由哪个 Agent 执行、耗时多久、消耗多少 token。追踪记录中不保存消息内容。" data-id="Setiap langkah dilacak dengan OpenTelemetry: agen mana yang berjalan, berapa lama, dan berapa token yang dipakai. Isi pesan tidak disimpan dalam jejak tersebut." data-fr="Chaque étape est tracée avec OpenTelemetry : quel agent a tourné, combien de temps et combien de jetons il a consommés. Le contenu des messages n&#x27;est pas conservé dans les traces.">Every step is traced with OpenTelemetry: which agent ran, how long it took, and how many tokens it used. Message content is not stored in the traces.</li>
+      <li data-en="Data-analysis code runs in a Docker sandbox with no network access and a read-only file system (pilot, tested with synthetic data)." data-zh="数据分析代码在无网络、只读文件系统的 Docker 沙箱中运行（试点阶段，使用合成数据测试）。" data-id="Kode analisis data berjalan di sandbox Docker tanpa akses jaringan dan dengan sistem berkas hanya-baca (uji coba dengan data sintetis)." data-fr="Le code d&#x27;analyse s&#x27;exécute dans un bac à sable Docker sans réseau et en lecture seule (pilote, testé sur des données synthétiques).">Data-analysis code runs in a Docker sandbox with no network access and a read-only file system (pilot, tested with synthetic data).</li>
+      <li data-en="167 automated tests cover routing, permissions, data checks, and the ticket workflow." data-zh="167 项自动化测试覆盖路由、权限、数据校验与建单流程。" data-id="167 pengujian otomatis mencakup perutean, izin, pemeriksaan data, dan alur pembuatan tiket." data-fr="167 tests automatisés couvrent le routage, les droits, les contrôles de données et le processus de création de tickets.">167 automated tests cover routing, permissions, data checks, and the ticket workflow.</li>
+    </ul>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">06</p>
+    <h2 class="section-title" data-en="Technology" data-zh="技术栈" data-id="Teknologi" data-fr="Technologies">Technology</h2>
+    <div class="project-tags" style="margin-bottom:20px">
+      <span class="tag">Python</span>
+      <span class="tag">LangGraph</span>
+      <span class="tag">OpenAI API</span>
+      <span class="tag">Feishu Open Platform</span>
+      <span class="tag">GLPI REST API</span>
+      <span class="tag">SQLite</span>
+      <span class="tag">OpenTelemetry</span>
+      <span class="tag">Docker</span>
+      <span class="tag">pytest</span>
+      <span class="tag">AWS EC2</span>
+    </div>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">07</p>
+    <h2 class="section-title" data-en="Limits and next steps" data-zh="局限与后续计划" data-id="Keterbatasan dan langkah berikutnya" data-fr="Limites et prochaines étapes">Limits and next steps</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="The multi-agent version is still an internal pilot with a small group of users." data-zh="多智能体版本仍处于内部试点阶段，仅开放给少数用户。" data-id="Versi multi-agen masih uji coba internal dengan sedikit pengguna." data-fr="La version multi-agents est encore un pilote interne, ouvert à un petit groupe d&#x27;utilisateurs.">The multi-agent version is still an internal pilot with a small group of users.</li>
+      <li data-en="The knowledge agent only links to documents that have been formally approved, and that list is still being prepared." data-zh="知识库 Agent 只链接经正式审批的文档，而该清单仍在整理中。" data-id="Agen pengetahuan hanya menautkan dokumen yang telah disetujui resmi, dan daftarnya masih disiapkan." data-fr="L&#x27;agent connaissances ne renvoie qu&#x27;aux documents formellement approuvés, et cette liste est encore en préparation.">The knowledge agent only links to documents that have been formally approved, and that list is still being prepared.</li>
+      <li data-en="Next: switch on the SAP and production-order agents, then roll the system out to more employees." data-zh="下一步：启用 SAP Agent 与生产订单 Agent，并逐步向更多员工推广。" data-id="Berikutnya: mengaktifkan agen SAP dan agen order produksi, lalu memperluas penggunaan ke lebih banyak karyawan." data-fr="Ensuite : activer les agents SAP et ordres de production, puis étendre le système à davantage d’employés.">Next: switch on the SAP and production-order agents, then roll the system out to more employees.</li>
+    </ul>
+  </section>
+
+  <div class="page-footer-nav">
+    <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
