@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lauren's Pâtisserie: One-Page Pitch — Erwin Susanto</title>
+  <title>Lauren's Pâtisserie: Online Store &amp; Mobile App — Erwin Susanto</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -16,52 +16,68 @@
   <div class="page-header">
     <div class="page-header-row">
       <div>
-        <p class="page-header-eyebrow">Project Pitch</p>
-        <h1 class="page-header-title">Lauren's Pâtisserie: Online Store &amp; Mobile App</h1>
-        <p class="page-header-sub">End-to-end ownership of a full-stack e-commerce platform for a real pastry business (storefront, mobile app, and API), with an AI-powered admin dashboard on top.</p>
+        <p class="page-header-eyebrow" data-en="Project Details" data-zh="项目详情" data-id="Detail Proyek" data-fr="Détails du projet">Project Details</p>
+        <h1 class="page-header-title" data-en="Lauren&#x27;s Pâtisserie: Online Store &amp; Mobile App" data-zh="Lauren&#x27;s Pâtisserie：糕点网店与移动应用" data-id="Lauren&#x27;s Pâtisserie: Toko Online &amp; Aplikasi Mobile" data-fr="Lauren&#x27;s Pâtisserie : boutique en ligne et application mobile">Lauren's Pâtisserie: Online Store &amp; Mobile App</h1>
+        <p class="page-header-sub" data-en="A complete ordering system for a home-based pastry business in Indonesia: website, mobile app, and a dashboard for the owner." data-zh="为印尼一家家庭式糕点商户打造的完整订购系统，包含网站、移动应用和店主管理后台。" data-id="Sistem pemesanan lengkap untuk usaha pastry rumahan di Indonesia: situs web, aplikasi mobile, dan dasbor untuk pemilik." data-fr="Un système de commande complet pour une pâtisserie artisanale à domicile en Indonésie : site web, application mobile et tableau de bord pour la gestion.">A complete ordering system for a home-based pastry business in Indonesia: website, mobile app, and a dashboard for the owner.</p>
       </div>
-      <a href="projects.html" class="project-link">← Back to Projects</a>
+      <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
     </div>
   </div>
 
   <section class="section fade-in">
     <p class="section-label">01</p>
-    <h2 class="section-title">Problem</h2>
-    <p class="section-desc">Lauren's Pâtisserie is a real, home-based pastry business in Indonesia. Before this platform, order-taking, payment confirmation, delivery coordination, and customer communication had no dedicated system: everything ran through ad hoc channels. There was no single source of truth for orders, no online payment collection, no structured delivery pricing, and no way for the owner to see revenue, top customers, or reviews without manually tallying them.</p>
+    <h2 class="section-title" data-en="The problem" data-zh="问题" data-id="Masalah" data-fr="Le problème">The problem</h2>
+    <p class="section-desc" data-en="The business had no single system for orders. Payments, deliveries, and customer messages were handled separately and by hand, so it was hard to see which orders were open, how much was being earned, or who the best customers were." data-zh="商户此前没有统一的订单系统，付款、配送和客户沟通都靠人工分别处理，难以掌握哪些订单尚未完成、收入多少，以及谁是最重要的客户。" data-id="Usaha ini belum punya satu sistem untuk pesanan. Pembayaran, pengiriman, dan pesan pelanggan ditangani terpisah secara manual, sehingga sulit mengetahui pesanan yang masih berjalan, besarnya pendapatan, atau pelanggan terbaiknya." data-fr="L&#x27;entreprise n&#x27;avait pas de système unique pour les commandes. Paiements, livraisons et messages étaient gérés séparément, à la main ; difficile de savoir quelles commandes étaient en cours, combien elle gagnait ou qui étaient ses meilleurs clients.">The business had no single system for orders. Payments, deliveries, and customer messages were handled separately and by hand, so it was hard to see which orders were open, how much was being earned, or who the best customers were.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">02</p>
-    <h2 class="section-title">Solution / System Type</h2>
-    <p class="section-desc">A four-app system built and owned end-to-end: a Next.js customer storefront for browsing, cart, and checkout; a Flutter mobile app mirroring the same customer flows on iOS and Android; an admin dashboard for order management, product catalog, and revenue/CRM views, with a Claude-powered natural-language assistant layered on top; and a single API (NestJS, Prisma, PostgreSQL) backing all three clients behind one shared contract, with JWT authentication.</p>
+    <h2 class="section-title" data-en="What I built" data-zh="我的方案" data-id="Yang saya buat" data-fr="Ce que j&#x27;ai réalisé">What I built</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="A website where customers browse, order, and pay." data-zh="供顾客浏览、下单和付款的网站。" data-id="Situs web tempat pelanggan melihat produk, memesan, dan membayar." data-fr="Un site web pour parcourir, commander et payer.">A website where customers browse, order, and pay.</li>
+      <li data-en="A mobile app for iPhone and Android with the same features." data-zh="功能相同的 iPhone 与 Android 移动应用。" data-id="Aplikasi mobile untuk iPhone dan Android dengan fitur yang sama." data-fr="Une application mobile iPhone et Android avec les mêmes fonctions.">A mobile app for iPhone and Android with the same features.</li>
+      <li data-en="A dashboard where the owner manages orders, products, sales, and reviews." data-zh="供店主管理订单、产品、销售与评价的后台。" data-id="Dasbor bagi pemilik untuk mengelola pesanan, produk, penjualan, dan ulasan." data-fr="Un tableau de bord pour gérer commandes, produits, ventes et avis.">A dashboard where the owner manages orders, products, sales, and reviews.</li>
+      <li data-en="An AI assistant in the dashboard that answers questions such as which products sold best this month." data-zh="后台内置 AI 助手，可回答“本月哪些产品卖得最好”等问题。" data-id="Asisten AI di dasbor yang menjawab pertanyaan seperti produk apa yang paling laris bulan ini." data-fr="Un assistant IA intégré qui répond à des questions comme : quels produits se sont le mieux vendus ce mois-ci ?">An AI assistant in the dashboard that answers questions such as which products sold best this month.</li>
+    </ul>
+    <p class="section-desc" data-en="Built with Next.js (website and dashboard), Flutter (mobile app), and NestJS with PostgreSQL (the shared server and database)." data-zh="技术栈：Next.js（网站与后台）、Flutter（移动应用）、NestJS 与 PostgreSQL（共用服务器与数据库）。" data-id="Dibangun dengan Next.js (situs web dan dasbor), Flutter (aplikasi mobile), serta NestJS dan PostgreSQL (server dan database bersama)." data-fr="Développé avec Next.js (site et tableau de bord), Flutter (application mobile), NestJS et PostgreSQL (serveur et base de données communs).">Built with Next.js (website and dashboard), Flutter (mobile app), and NestJS with PostgreSQL (the shared server and database).</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">03</p>
-    <h2 class="section-title">Process</h2>
-    <p class="section-desc">The order lifecycle is modeled as an explicit state machine, from pending payment through confirmation, preparation, and delivery, with cancellation reachable from any stage along the way. Payment confirmation is driven entirely by a verified webhook from the payment provider, not a client-side "I paid" call, and that same event is what awards loyalty points and triggers notifications, so it was treated with production-grade care from the start. Delivery pricing is a deterministic quote (free within a set radius, a flat fee further out, and rejection beyond that), and customers get kept in the loop through WhatsApp, email, and Telegram order notifications, designed to fail silently so a notification outage never blocks the underlying order.</p>
+    <h2 class="section-title" data-en="How it works" data-zh="工作原理" data-id="Cara kerjanya" data-fr="Comment ça marche">How it works</h2>
+    <ol style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="The customer orders and pays online through Midtrans, an Indonesian payment service." data-zh="顾客在线下单，并通过印尼支付平台 Midtrans 付款。" data-id="Pelanggan memesan dan membayar secara online lewat Midtrans, layanan pembayaran Indonesia." data-fr="Le client commande et paie en ligne via Midtrans, un service de paiement indonésien.">The customer orders and pays online through Midtrans, an Indonesian payment service.</li>
+      <li data-en="The order is confirmed only when the payment service itself reports the payment, so nobody can fake a paid order." data-zh="只有在支付平台确认到账后，订单才会生效，从而避免伪造付款。" data-id="Pesanan baru dikonfirmasi setelah layanan pembayaran sendiri melaporkan pembayarannya, sehingga status lunas tidak bisa dipalsukan." data-fr="La commande n&#x27;est confirmée que lorsque le service de paiement signale lui-même le règlement, ce qui évite les faux paiements.">The order is confirmed only when the payment service itself reports the payment, so nobody can fake a paid order.</li>
+      <li data-en="The order then moves through clear stages: confirmed, in preparation, out for delivery, delivered." data-zh="随后订单依次经过明确的阶段：已确认、制作中、配送中、已送达。" data-id="Pesanan lalu melewati tahap yang jelas: dikonfirmasi, disiapkan, dikirim, diterima." data-fr="La commande suit ensuite des étapes claires : confirmée, en préparation, en livraison, livrée.">The order then moves through clear stages: confirmed, in preparation, out for delivery, delivered.</li>
+      <li data-en="Delivery cost is calculated automatically: free nearby, a fixed fee further away, and unavailable beyond a set distance." data-zh="配送费自动计算：近距离免费，较远收取固定费用，超出范围则不配送。" data-id="Ongkos kirim dihitung otomatis: gratis untuk jarak dekat, tarif tetap untuk jarak lebih jauh, dan tidak tersedia di luar batas tertentu." data-fr="Les frais de livraison sont calculés automatiquement : gratuits à proximité, forfait plus loin, indisponible au-delà d&#x27;une certaine distance.">Delivery cost is calculated automatically: free nearby, a fixed fee further away, and unavailable beyond a set distance.</li>
+      <li data-en="Customers receive updates by WhatsApp, email, or Telegram." data-zh="顾客通过 WhatsApp、邮件或 Telegram 接收进度通知。" data-id="Pelanggan menerima kabar lewat WhatsApp, email, atau Telegram." data-fr="Les clients sont informés par WhatsApp, e-mail ou Telegram.">Customers receive updates by WhatsApp, email, or Telegram.</li>
+    </ol>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">04</p>
-    <h2 class="section-title">Data Source</h2>
-    <p class="section-desc">The platform runs on real, live business data (real customers, real orders moving through the full lifecycle, real payment webhooks, and real product/review submissions, with reviews unlocking only after a delivered order) rather than a demo or seed dataset. Day-by-day revenue combines online orders with manually entered offline (in-store) sales, so the dashboard reflects the whole business, not just what happens online.</p>
+    <h2 class="section-title" data-en="The data" data-zh="数据" data-id="Data" data-fr="Les données">The data</h2>
+    <p class="section-desc" data-en="Real customers, orders, and payments. Reviews can only be written after an order has been delivered, and in-store sales can be entered by hand, so the dashboard covers the whole business." data-zh="数据来自真实的顾客、订单与付款。只有在订单送达后才能撰写评价；线下销售也可手动录入，使后台反映整个业务的全貌。" data-id="Pelanggan, pesanan, dan pembayaran nyata. Ulasan hanya bisa ditulis setelah pesanan diterima, dan penjualan offline bisa dimasukkan manual, sehingga dasbor mencakup seluruh usaha." data-fr="De vrais clients, commandes et paiements. Un avis n&#x27;est possible qu&#x27;après livraison, et les ventes hors ligne peuvent être saisies à la main : le tableau de bord couvre ainsi toute l&#x27;activité.">Real customers, orders, and payments. Reviews can only be written after an order has been delivered, and in-store sales can be entered by hand, so the dashboard covers the whole business.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">05</p>
-    <h2 class="section-title">Result</h2>
-    <p class="section-desc">A single owner now runs the whole order pipeline, from browsing through delivery, through one system instead of scattered manual coordination. The admin dashboard doubles as a lightweight CRM: a live summary of users, products, orders, and revenue split by product versus delivery, a day-by-day revenue and order-count trend, a top-customers-by-spend leaderboard with loyalty points, and full order, review, and offline-sales listings. Layered on top is a Claude-powered assistant that answers natural-language questions grounded in the business's actual live numbers and helps surface trends, feedback, and opportunities worth acting on. It only has read access, by design, so it can point things out but never change anything on its own.</p>
+    <h2 class="section-title" data-en="The result" data-zh="成果" data-id="Hasil" data-fr="Le résultat">The result</h2>
+    <p class="section-desc" data-en="The store is live. One person can now run the whole process, from order to delivery, in one system, and see daily sales, top customers, and reviews at a glance." data-zh="商店已正式上线。如今一个人即可在同一系统中管理从下单到配送的全过程，并一目了然地查看每日销售、重要客户与评价。" data-id="Toko ini sudah beroperasi. Satu orang kini bisa menjalankan seluruh proses, dari pesanan hingga pengiriman, dalam satu sistem, sekaligus melihat penjualan harian, pelanggan teratas, dan ulasan dengan cepat." data-fr="La boutique est en ligne. Une seule personne peut désormais gérer tout le processus, de la commande à la livraison, et voir d&#x27;un coup d&#x27;œil les ventes du jour, les meilleurs clients et les avis.">The store is live. One person can now run the whole process, from order to delivery, in one system, and see daily sales, top customers, and reviews at a glance.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">06</p>
-    <h2 class="section-title">Challenges &amp; Opportunities</h2>
-    <p class="section-desc">Building for a live, real-money business meant treating payment and order-status logic with production-grade care from the very first version rather than adding safeguards later. Product images are stored as compressed data directly in the database rather than a separate object store, a deliberate tradeoff that keeps the whole system running on zero extra infrastructure at the cost of larger query payloads as the catalog and review volume grow; migrating to object storage is a known lever if that ever becomes the bottleneck. Looking ahead, there's room to grow the platform further, including expanding what the AI assistant can help with as the dashboard's data and the owner's needs evolve, for example drafting customer replies or suggesting restock actions on top of the read-only foundation already shipped.</p>
+    <h2 class="section-title" data-en="Limits and next steps" data-zh="局限与后续计划" data-id="Keterbatasan dan langkah berikutnya" data-fr="Limites et prochaines étapes">Limits and next steps</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="Because real money is involved, payment and order steps were built with extra care from the first version." data-zh="由于涉及真实资金，付款与订单环节从第一版起就格外谨慎地开发。" data-id="Karena menyangkut uang sungguhan, bagian pembayaran dan pesanan dibuat ekstra hati-hati sejak versi pertama." data-fr="Comme il s&#x27;agit d&#x27;argent réel, le paiement et les commandes ont été développés avec un soin particulier dès la première version.">Because real money is involved, payment and order steps were built with extra care from the first version.</li>
+      <li data-en="The AI assistant can read the business data but cannot change anything. This is deliberate." data-zh="AI 助手只能读取业务数据，不能作任何修改，这是有意的设计。" data-id="Asisten AI hanya bisa membaca data usaha, tidak bisa mengubah apa pun. Ini disengaja." data-fr="L&#x27;assistant IA peut lire les données mais ne peut rien modifier. C&#x27;est volontaire.">The AI assistant can read the business data but cannot change anything. This is deliberate.</li>
+      <li data-en="Next ideas: let the assistant draft replies to customers and suggest when to restock." data-zh="后续设想：让助手草拟客户回复，并提示补货时机。" data-id="Ide berikutnya: asisten membantu menyusun balasan pelanggan dan menyarankan waktu isi ulang stok." data-fr="Prochaines idées : rédiger des brouillons de réponse aux clients et suggérer quand réapprovisionner.">Next ideas: let the assistant draft replies to customers and suggest when to restock.</li>
+    </ul>
   </section>
 
   <div class="page-footer-nav">
-    <a href="projects.html" class="project-link">← Back to Projects</a>
+    <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
   </div>
 
 </div>

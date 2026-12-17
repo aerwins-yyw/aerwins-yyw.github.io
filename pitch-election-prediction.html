@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Election Prediction: One-Page Pitch — Erwin Susanto</title>
+  <title>2024 Indonesia Regional Election Prediction — Erwin Susanto</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -16,11 +16,11 @@
   <div class="page-header">
     <div class="page-header-row">
       <div>
-        <p class="page-header-eyebrow">Project Pitch</p>
-        <h1 class="page-header-title">2024 Indonesia Regional Election Prediction</h1>
-        <p class="page-header-sub">Predicting the win probability of 1,553 candidates across all 545 races in Indonesia's 2024 simultaneous regional elections for Kompas R&amp;D, the research department of a national newspaper, at a scale with too few historical elections to train on directly.</p>
+        <p class="page-header-eyebrow" data-en="Project Details" data-zh="项目详情" data-id="Detail Proyek" data-fr="Détails du projet">Project Details</p>
+        <h1 class="page-header-title" data-en="2024 Indonesia Regional Election Prediction" data-zh="2024 年印尼地方选举预测" data-id="Prediksi Pilkada Serentak 2024" data-fr="Prédiction des élections régionales indonésiennes de 2024">2024 Indonesia Regional Election Prediction</h1>
+        <p class="page-header-sub" data-en="Estimating every candidate&#x27;s chance of winning: 1,553 candidates in 545 races, for the research department of Kompas, an Indonesian national newspaper." data-zh="为印尼全国性报纸 Kompas 的研究部门，估算 545 场选举中全部 1,553 名候选人的当选概率。" data-id="Memperkirakan peluang menang setiap kandidat: 1.553 kandidat di 545 kontestasi, untuk Litbang Kompas." data-fr="Estimer les chances de victoire de chaque candidat : 1 553 candidats, 545 scrutins, pour le département de recherche de Kompas, un quotidien national indonésien.">Estimating every candidate's chance of winning: 1,553 candidates in 545 races, for the research department of Kompas, an Indonesian national newspaper.</p>
       </div>
-      <a href="projects.html" class="project-link">← Back to Projects</a>
+      <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
     </div>
   </div>
 
@@ -33,44 +33,53 @@
     </div>
   </div>
 
+  
+
   <section class="section fade-in">
     <p class="section-label">01</p>
-    <h2 class="section-title">Problem</h2>
-    <p class="section-desc">Indonesia's 2024 simultaneous regional elections covered 545 separate races (37 provinces, 415 regencies, 93 cities) with 1,553 candidates running, and Kompas R&amp;D needed electability estimates across all of them. The core obstacle wasn't the number of races, it was that Indonesia simply hasn't had enough past regional election cycles for a conventional statistical model to learn reliable patterns directly, the way a model trained on decades of granular election data elsewhere might.</p>
+    <h2 class="section-title" data-en="The problem" data-zh="问题" data-id="Masalah" data-fr="Le problème">The problem</h2>
+    <p class="section-desc" data-en="In 2024, Indonesia elected the leaders of 37 provinces, 415 regencies, and 93 cities at the same time. Kompas needed a consistent estimate for every race, but there were too few comparable past elections for a standard model to learn from." data-zh="2024 年，印尼同时选举 37 个省、415 个县和 93 个市的地方领导人。Kompas 需要对每场选举作出一致的估算，但可比的历史选举太少，常规模型难以从中学习。" data-id="Pada 2024, Indonesia memilih kepala daerah di 37 provinsi, 415 kabupaten, dan 93 kota secara serentak. Kompas membutuhkan perkiraan yang konsisten untuk setiap kontestasi, tetapi data pilkada sebelumnya yang sebanding terlalu sedikit untuk melatih model biasa." data-fr="En 2024, l&#x27;Indonésie a élu en même temps les dirigeants de 37 provinces, 415 régences et 93 villes. Kompas avait besoin d&#x27;une estimation cohérente pour chaque scrutin, mais trop peu d&#x27;élections passées étaient comparables pour entraîner un modèle classique.">In 2024, Indonesia elected the leaders of 37 provinces, 415 regencies, and 93 cities at the same time. Kompas needed a consistent estimate for every race, but there were too few comparable past elections for a standard model to learn from.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">02</p>
-    <h2 class="section-title">Solution / System Type</h2>
-    <p class="section-desc">A discrete-choice model (conditional logit), the standard econometric tool for "pick one winner among several competing options" problems, applied separately within each race rather than as a single independent win/lose classifier per candidate. To offset the shortage of historical Indonesian election cycles to train on, generative AI was used to synthesize additional plausible training examples resembling real past elections.</p>
+    <h2 class="section-title" data-en="What I built" data-zh="我的方案" data-id="Yang saya buat" data-fr="Ce que j&#x27;ai réalisé">What I built</h2>
+    <p class="section-desc" data-en="A model that compares the candidates within each race, instead of judging each one alone. This matters because only one of them can win. The method is called a conditional logit model, and it is widely used to study how people choose between options." data-zh="一个在每场选举内部比较候选人的模型，而非孤立地评估每个人，因为最终只有一人能当选。该方法称为条件 Logit 模型，常用于研究人们如何在多个选项中作出选择。" data-id="Model yang membandingkan para kandidat di dalam setiap kontestasi, bukan menilai masing-masing secara terpisah, karena hanya satu yang bisa menang. Metodenya disebut conditional logit, yang lazim dipakai untuk mempelajari cara orang memilih di antara beberapa pilihan." data-fr="Un modèle qui compare les candidats au sein de chaque scrutin au lieu de les juger isolément, car un seul peut gagner. La méthode, le logit conditionnel, est courante pour étudier comment on choisit entre plusieurs options.">A model that compares the candidates within each race, instead of judging each one alone. This matters because only one of them can win. The method is called a conditional logit model, and it is widely used to study how people choose between options.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">03</p>
-    <h2 class="section-title">Process</h2>
-    <p class="section-desc">Features were engineered per candidate from incumbency status, party coalition strength, and how well a party's typical base fits the specific district. A conditional logit model was fit on these features, then within each individual race, every candidate's score was pushed through a softmax function, converting raw scores into win probabilities that necessarily sum to one across all candidates in that race, avoiding the common mistake of scoring each candidate's chances independently as if they weren't competing for the same seat.</p>
+    <h2 class="section-title" data-en="How it works" data-zh="工作原理" data-id="Cara kerjanya" data-fr="Comment ça marche">How it works</h2>
+    <ol style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="Each candidate is described by three main factors: whether they already hold the office, how strong their party coalition is, and how well the party usually does in that area." data-zh="用三个主要因素描述每位候选人：是否为现任、政党联盟的实力，以及该政党在当地的一贯表现。" data-id="Setiap kandidat digambarkan dengan tiga faktor utama: apakah petahana, seberapa kuat koalisi partainya, dan seberapa cocok partai itu dengan daerahnya." data-fr="Chaque candidat est décrit par trois facteurs : est-il sortant, quelle est la force de sa coalition, et son parti est-il bien implanté localement ?">Each candidate is described by three main factors: whether they already hold the office, how strong their party coalition is, and how well the party usually does in that area.</li>
+      <li data-en="The model gives each candidate a score." data-zh="模型为每位候选人打分。" data-id="Model memberi skor kepada setiap kandidat." data-fr="Le modèle attribue un score à chaque candidat.">The model gives each candidate a score.</li>
+      <li data-en="The scores in each race are converted into chances of winning that add up to 100% (a step called softmax)." data-zh="将每场选举中的得分转换为当选概率，且合计为 100%（该步骤称为 softmax）。" data-id="Skor di setiap kontestasi diubah menjadi peluang menang yang berjumlah 100% (langkah ini disebut softmax)." data-fr="Les scores de chaque scrutin sont convertis en chances de victoire totalisant 100 % (étape appelée softmax).">The scores in each race are converted into chances of winning that add up to 100% (a step called softmax).</li>
+    </ol>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">04</p>
-    <h2 class="section-title">Data Source</h2>
-    <p class="section-desc">Historical Indonesian regional election results at the candidate and race level (incumbency, party coalition, party-district fit), augmented with generative AI-produced synthetic training examples to offset how few real historical election cycles exist to learn from.</p>
+    <h2 class="section-title" data-en="The data" data-zh="数据" data-id="Data" data-fr="Les données">The data</h2>
+    <p class="section-desc" data-en="Results of earlier regional elections, by candidate and by race. Because there were few of them, generative AI was used to create additional realistic training examples." data-zh="数据为历届地方选举的候选人及选举结果。由于数量有限，研究使用生成式 AI 补充了贴近真实情况的训练样本。" data-id="Hasil pilkada sebelumnya, per kandidat dan per kontestasi. Karena jumlahnya sedikit, AI generatif digunakan untuk membuat contoh latih tambahan yang realistis." data-fr="Les résultats d&#x27;élections régionales antérieures, par candidat et par scrutin. Comme ils étaient peu nombreux, l&#x27;IA générative a servi à créer des exemples d&#x27;entraînement réalistes supplémentaires.">Results of earlier regional elections, by candidate and by race. Because there were few of them, generative AI was used to create additional realistic training examples.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">05</p>
-    <h2 class="section-title">Result</h2>
-    <p class="section-desc">Produced win-probability estimates for all 1,553 candidates across all 545 simultaneous races for Kompas R&amp;D, covering the full set of 2024 provincial, regency, and city contests at once.</p>
+    <h2 class="section-title" data-en="The result" data-zh="成果" data-id="Hasil" data-fr="Le résultat">The result</h2>
+    <p class="section-desc" data-en="Chances of winning for all 1,553 candidates in all 545 races, calculated in the same way so that they can be compared across the country. The maps above show the background, not the predictions: registered voters in each region and, when you click, the candidates." data-zh="得出全部 545 场选举中 1,553 名候选人的当选概率，计算方法统一，可在全国范围内比较。上方地图展示的是背景信息而非预测结果：各地区的登记选民人数，点击后可查看候选人。" data-id="Peluang menang untuk seluruh 1.553 kandidat di 545 kontestasi, dihitung dengan cara yang sama sehingga bisa dibandingkan di seluruh Indonesia. Peta di atas menampilkan latar belakang, bukan hasil prediksi: jumlah pemilih terdaftar per daerah dan, bila diklik, pasangan calonnya." data-fr="Les chances de victoire des 1 553 candidats dans les 545 scrutins, calculées de la même façon et donc comparables dans tout le pays. Les cartes ci-dessus montrent le contexte, pas les prédictions : le nombre d&#x27;électeurs inscrits par région et, au clic, les candidats.">Chances of winning for all 1,553 candidates in all 545 races, calculated in the same way so that they can be compared across the country. The maps above show the background, not the predictions: registered voters in each region and, when you click, the candidates.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">06</p>
-    <h2 class="section-title">Challenges &amp; Opportunities</h2>
-    <p class="section-desc">The central challenge throughout was data scarcity: unlike election systems with decades of granular, precinct-level historical data, Indonesia's regional elections don't have nearly enough past cycles for a model to learn reliable patterns on their own, which is exactly why synthetic augmentation carried real weight here rather than being a nice-to-have. Framing the problem as a discrete choice with a softmax normalization, rather than scoring each candidate in isolation, is what keeps predictions coherent at the level that actually matters: who wins a given race, not just who looks individually electable.</p>
+    <h2 class="section-title" data-en="Limits and next steps" data-zh="局限与后续计划" data-id="Keterbatasan dan langkah berikutnya" data-fr="Limites et prochaines étapes">Limits and next steps</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="AI-generated examples help fill gaps, but they cannot fully replace real election results." data-zh="AI 生成的样本有助于填补空缺，但无法完全取代真实的选举结果。" data-id="Contoh buatan AI membantu mengisi kekosongan, tetapi tidak bisa sepenuhnya menggantikan hasil pemilu nyata." data-fr="Les exemples générés par l&#x27;IA comblent des lacunes, mais ne remplacent pas de vrais résultats électoraux.">AI-generated examples help fill gaps, but they cannot fully replace real election results.</li>
+      <li data-en="The 2024 results can now be added as real data to improve a future version." data-zh="2024 年的选举结果如今可作为真实数据加入，以改进后续版本。" data-id="Hasil Pilkada 2024 kini bisa ditambahkan sebagai data nyata untuk menyempurnakan versi berikutnya." data-fr="Les résultats de 2024 peuvent désormais servir de données réelles pour améliorer une prochaine version.">The 2024 results can now be added as real data to improve a future version.</li>
+    </ul>
   </section>
 
   <div class="page-footer-nav">
-    <a href="projects.html" class="project-link">← Back to Projects</a>
+    <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
   </div>
 
 </div>

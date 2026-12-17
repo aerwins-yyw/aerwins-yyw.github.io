@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SpaceX Landing Prediction: One-Page Pitch — Erwin Susanto</title>
+  <title>SpaceX Falcon 9 Landing Prediction — Erwin Susanto</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -16,11 +16,11 @@
   <div class="page-header">
     <div class="page-header-row">
       <div>
-        <p class="page-header-eyebrow">Project Pitch</p>
-        <h1 class="page-header-title">SpaceX Falcon 9 Landing Prediction</h1>
-        <p class="page-header-sub">Predicting whether a Falcon 9 first stage will land successfully, for the IBM Data Science capstone's scenario of assessing the feasibility of a competing satellite-launch bid.</p>
+        <p class="page-header-eyebrow" data-en="Project Details" data-zh="项目详情" data-id="Detail Proyek" data-fr="Détails du projet">Project Details</p>
+        <h1 class="page-header-title" data-en="SpaceX Falcon 9 Landing Prediction" data-zh="猎鹰 9 号一级火箭着陆预测" data-id="Prediksi Pendaratan Falcon 9 SpaceX" data-fr="Prédiction d&#x27;atterrissage du premier étage de Falcon 9">SpaceX Falcon 9 Landing Prediction</h1>
+        <p class="page-header-sub" data-en="Predicting whether the first stage of a Falcon 9 rocket will land safely. Final project for the IBM Data Science certificate." data-zh="预测猎鹰 9 号火箭一级能否安全着陆。IBM 数据科学证书毕业项目。" data-id="Memprediksi apakah tahap pertama roket Falcon 9 akan mendarat dengan selamat. Proyek akhir sertifikat Data Science IBM." data-fr="Prédire si le premier étage d&#x27;une fusée Falcon 9 atterrira sans encombre. Projet final du certificat Data Science d&#x27;IBM.">Predicting whether the first stage of a Falcon 9 rocket will land safely. Final project for the IBM Data Science certificate.</p>
       </div>
-      <a href="projects.html" class="project-link">← Back to Projects</a>
+      <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
     </div>
   </div>
 
@@ -36,44 +36,58 @@
     </div>
   </div>
 
+  
+
   <section class="section fade-in">
     <p class="section-label">01</p>
-    <h2 class="section-title">Problem</h2>
-    <p class="section-desc">Advances in space technology have transformed the commercial space industry, with companies like SpaceX leading the way in cost-effective space exploration. One of SpaceX's key innovations is the reusability of the Falcon 9 first-stage booster, which dramatically reduces the cost of space missions: a typical Falcon 9 launch costs around $62 million, versus more than $165 million for other providers, and the ability to successfully land and reuse the first stage is a crucial factor in those savings. This capstone project for the IBM Data Science program focuses on predicting the success of a Falcon 9 first-stage landing, information particularly valuable for competing aerospace companies evaluating the feasibility of bidding against SpaceX for commercial satellite launches.</p>
+    <h2 class="section-title" data-en="The problem" data-zh="问题" data-id="Masalah" data-fr="Le problème">The problem</h2>
+    <p class="section-desc" data-en="The first stage is the largest and most expensive part of the rocket. SpaceX can land it and use it again, which is a main reason its launches cost about $62 million, compared with more than $165 million at other providers (figures from the course)." data-zh="一级是火箭中最大、最昂贵的部分。SpaceX 能将其回收并重复使用，这是其发射费用约为 6200 万美元、而其他供应商超过 1.65 亿美元的主要原因（数据来自课程资料）。" data-id="Tahap pertama adalah bagian roket yang terbesar dan termahal. SpaceX bisa mendaratkan dan memakainya kembali. Inilah alasan utama biaya peluncurannya sekitar $62 juta, dibanding lebih dari $165 juta di penyedia lain (angka dari materi kursus)." data-fr="Le premier étage est la partie la plus grande et la plus chère de la fusée. SpaceX peut le récupérer et le réutiliser, ce qui explique en grande partie un lancement à environ 62 millions de dollars, contre plus de 165 millions ailleurs (chiffres du cours).">The first stage is the largest and most expensive part of the rocket. SpaceX can land it and use it again, which is a main reason its launches cost about $62 million, compared with more than $165 million at other providers (figures from the course).</p>
+    <p class="section-desc" data-en="In the project scenario, a competitor wants to bid against SpaceX. Knowing whether a landing is likely helps estimate what SpaceX&#x27;s launch will really cost." data-zh="在项目设定的场景中，一家竞争对手希望与 SpaceX 竞标。了解着陆成功的可能性，有助于估算 SpaceX 的实际发射成本。" data-id="Dalam skenario proyek, sebuah pesaing ingin ikut tender melawan SpaceX. Mengetahui kemungkinan pendaratan berhasil membantu memperkirakan biaya peluncuran SpaceX yang sebenarnya." data-fr="Dans le scénario du projet, un concurrent veut répondre à un appel d&#x27;offres face à SpaceX. Savoir si l&#x27;atterrissage est probable aide à estimer le coût réel du lancement.">In the project scenario, a competitor wants to bid against SpaceX. Knowing whether a landing is likely helps estimate what SpaceX's launch will really cost.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">02</p>
-    <h2 class="section-title">Solution / System Type</h2>
-    <p class="section-desc">A full data-science pipeline built for the IBM Data Science capstone: data collection from two independent sources, SQL-based exploratory analysis, geospatial analysis of launch sites, an interactive dashboard, and four classification models, logistic regression, SVM, decision tree, and KNN, trained to predict first-stage landing success or failure from launch features.</p>
+    <h2 class="section-title" data-en="What I built" data-zh="我的方案" data-id="Yang saya buat" data-fr="Ce que j&#x27;ai réalisé">What I built</h2>
+    <p class="section-desc" data-en="A full data project, from collecting launch records to prediction, including an interactive map of launch sites, a dashboard, and four prediction models." data-zh="一个完整的数据项目，涵盖从收集发射记录到预测的全过程，包括发射场互动地图、数据面板和四种预测模型。" data-id="Proyek data lengkap, dari pengumpulan catatan peluncuran hingga prediksi, termasuk peta interaktif lokasi peluncuran, dasbor, dan empat model prediksi." data-fr="Un projet de données complet, de la collecte des lancements à la prédiction, avec une carte interactive des sites, un tableau de bord et quatre modèles.">A full data project, from collecting launch records to prediction, including an interactive map of launch sites, a dashboard, and four prediction models.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">03</p>
-    <h2 class="section-title">Process</h2>
-    <p class="section-desc">Launch records (flight number, date, booster version, payload mass, orbit, launch site, landing outcome) were collected from SpaceX's own REST API and cross-checked against an independently scraped Wikipedia table of Falcon 9 and Falcon Heavy launches, then wrangled into a binary success/fail label. Exploratory analysis combined SQL queries (for example, total payload delivered for NASA's Commercial Resupply missions) with an interactive Folium map of launch-site locations and success rates, plus a Plotly Dash dashboard for exploring payload, site, and outcome relationships. Four classifiers were then trained on standardized features with an 80/20 train-test split and hyperparameter tuning via grid search, and compared on the held-out test set: logistic regression, a simple linear classifier for binary outcomes; SVM, which separates classes with an optimal hyperplane; decision tree, which learns split rules from the data; and KNN, which classifies by majority vote among neighboring points.</p>
+    <h2 class="section-title" data-en="How it works" data-zh="工作原理" data-id="Cara kerjanya" data-fr="Comment ça marche">How it works</h2>
+    <ol style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="Collect launch records from SpaceX&#x27;s public data service and check them against Wikipedia." data-zh="从 SpaceX 公开数据接口收集发射记录，并与维基百科核对。" data-id="Mengumpulkan catatan peluncuran dari layanan data publik SpaceX dan mencocokkannya dengan Wikipedia." data-fr="Collecter les lancements via le service de données public de SpaceX et les recouper avec Wikipédia.">Collect launch records from SpaceX's public data service and check them against Wikipedia.</li>
+      <li data-en="Mark each landing as a success or a failure." data-zh="将每次着陆标记为成功或失败。" data-id="Menandai setiap pendaratan sebagai berhasil atau gagal." data-fr="Classer chaque atterrissage en réussite ou échec.">Mark each landing as a success or a failure.</li>
+      <li data-en="Look for patterns by launch site, orbit, and weight carried." data-zh="按发射场、轨道和载荷重量寻找规律。" data-id="Mencari pola menurut lokasi peluncuran, orbit, dan berat muatan." data-fr="Chercher des tendances selon le site, l&#x27;orbite et la charge transportée.">Look for patterns by launch site, orbit, and weight carried.</li>
+      <li data-en="Train four models (logistic regression, SVM, decision tree, and KNN) on 80% of the launches and test them on the other 20%." data-zh="用 80% 的发射数据训练四种模型（逻辑回归、SVM、决策树与 KNN），再用其余 20% 进行测试。" data-id="Melatih empat model (logistic regression, SVM, decision tree, dan KNN) pada 80% peluncuran dan mengujinya pada 20% sisanya." data-fr="Entraîner quatre modèles (régression logistique, SVM, arbre de décision et KNN) sur 80 % des lancements et les tester sur les 20 % restants.">Train four models (logistic regression, SVM, decision tree, and KNN) on 80% of the launches and test them on the other 20%.</li>
+    </ol>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">04</p>
-    <h2 class="section-title">Data Source</h2>
-    <p class="section-desc">SpaceX's own REST API for structured launch records, plus an independently scraped Wikipedia table of Falcon 9 and Falcon Heavy launches used as a cross-check on the API data, covering roughly 100 historical launches with their launch-site, payload, orbit, and landing-outcome details.</p>
+    <h2 class="section-title" data-en="The data" data-zh="数据" data-id="Data" data-fr="Les données">The data</h2>
+    <p class="section-desc" data-en="About 100 past Falcon 9 launches, with the date, launch site, weight carried, orbit, and landing result of each." data-zh="约 100 次猎鹰 9 号历史发射记录，包含日期、发射场、载荷重量、轨道与着陆结果。" data-id="Sekitar 100 peluncuran Falcon 9 sebelumnya, masing-masing dengan tanggal, lokasi, berat muatan, orbit, dan hasil pendaratan." data-fr="Environ 100 lancements passés de Falcon 9, avec pour chacun la date, le site, la charge transportée, l&#x27;orbite et le résultat de l&#x27;atterrissage.">About 100 past Falcon 9 launches, with the date, launch site, weight carried, orbit, and landing result of each.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">05</p>
-    <h2 class="section-title">Result</h2>
-    <p class="section-desc">All four models performed similarly on the held-out test set, at around 83% accuracy. The exploratory analysis backing this up found that launch success rate has clearly improved over time (from 0% in the earliest years to consistently 80%+ by 2019-2020), that certain orbits (ES-L1, GEO, HEO, SSO) had a 100% success rate in the data, and that launch sites cluster near the equator, which reduces fuel needs by taking advantage of Earth's rotational speed.</p>
+    <h2 class="section-title" data-en="The result" data-zh="成果" data-id="Hasil" data-fr="Le résultat">The result</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="All four models predicted the landing result correctly in about 83% of the test launches." data-zh="四种模型在测试发射中的预测准确率均约为 83%。" data-id="Keempat model memprediksi hasil pendaratan dengan benar pada sekitar 83% peluncuran uji." data-fr="Les quatre modèles ont prédit correctement le résultat dans environ 83 % des lancements de test.">All four models predicted the landing result correctly in about 83% of the test launches.</li>
+      <li data-en="Success improved greatly over time, from 0% in the earliest years to more than 80% by 2019 and 2020." data-zh="着陆成功率随时间大幅提升，从最初几年的 0% 上升到 2019 至 2020 年的 80% 以上。" data-id="Tingkat keberhasilan meningkat pesat, dari 0% pada tahun-tahun awal menjadi lebih dari 80% pada 2019 dan 2020." data-fr="Le taux de réussite a fortement progressé, de 0 % les premières années à plus de 80 % en 2019 et 2020.">Success improved greatly over time, from 0% in the earliest years to more than 80% by 2019 and 2020.</li>
+    </ul>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">06</p>
-    <h2 class="section-title">Challenges &amp; Opportunities</h2>
-    <p class="section-desc">With roughly 100 historical launches to learn from, there's a real limited-data ceiling here. Four very different classifier types converging on almost the same 83% accuracy is itself informative: it suggests the data's signal ceiling has been reached rather than that a smarter algorithm would meaningfully improve on it, so further gains would likely need new features (more granular payload or mission specs, for instance) rather than a different model, a useful negative result about where model choice stops mattering.</p>
+    <h2 class="section-title" data-en="Limits and next steps" data-zh="局限与后续计划" data-id="Keterbatasan dan langkah berikutnya" data-fr="Limites et prochaines étapes">Limits and next steps</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="Only about 20 launches were available for testing, so the 83% is a rough figure." data-zh="可用于测试的发射仅约 20 次，因此 83% 只是粗略估计。" data-id="Hanya sekitar 20 peluncuran yang tersedia untuk pengujian, jadi angka 83% masih kasar." data-fr="Une vingtaine de lancements seulement servaient au test : ces 83 % restent approximatifs.">Only about 20 launches were available for testing, so the 83% is a rough figure.</li>
+      <li data-en="Because four very different models gave the same result, more data would probably help more than a more complex model." data-zh="四种差异很大的模型得出相同结果，说明增加数据可能比采用更复杂的模型更有效。" data-id="Karena empat model yang sangat berbeda memberi hasil sama, menambah data kemungkinan lebih membantu daripada model yang lebih rumit." data-fr="Quatre modèles très différents donnant le même résultat, davantage de données aiderait sans doute plus qu&#x27;un modèle plus complexe.">Because four very different models gave the same result, more data would probably help more than a more complex model.</li>
+    </ul>
   </section>
 
   <div class="page-footer-nav">
-    <a href="projects.html" class="project-link">← Back to Projects</a>
+    <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
   </div>
 
 </div>

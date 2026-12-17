@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ej: One-Page Pitch — Erwin Susanto</title>
+  <title>EJ: Personal AI Assistant — Erwin Susanto</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -16,58 +16,63 @@
   <div class="page-header">
     <div class="page-header-row">
       <div>
-        <p class="page-header-eyebrow">Project Pitch</p>
-        <h1 class="page-header-title">EJ: Personal AI Assistant</h1>
-        <p class="page-header-sub">A Claude-based personal agent with 80+ tools across email, calendar, documents, tasks, and finance, reachable by web, Telegram, WhatsApp, and EJ Passport, a pocket voice badge running custom firmware based on FoloToy's open-source code.</p>
+        <p class="page-header-eyebrow" data-en="Project Details" data-zh="项目详情" data-id="Detail Proyek" data-fr="Détails du projet">Project Details</p>
+        <h1 class="page-header-title" data-en="EJ: Personal AI Assistant" data-zh="EJ：个人 AI 助手" data-id="EJ: Asisten AI Pribadi" data-fr="EJ : assistant IA personnel">EJ: Personal AI Assistant</h1>
+        <p class="page-header-sub" data-en="One assistant for my email, calendar, documents, tasks, and finances. I can talk to it by chat or voice, and it remembers what matters." data-zh="一个统一管理邮件、日历、文档、任务与财务的助手，可通过文字或语音交流，并能记住重要信息。" data-id="Satu asisten untuk email, kalender, dokumen, tugas, dan keuangan saya. Bisa diajak bicara lewat chat atau suara, dan mengingat hal-hal penting." data-fr="Un seul assistant pour mes e-mails, mon calendrier, mes documents, mes tâches et mes finances. Il répond par chat ou à la voix et retient l&#x27;essentiel.">One assistant for my email, calendar, documents, tasks, and finances. I can talk to it by chat or voice, and it remembers what matters.</p>
       </div>
-      <a href="projects.html" class="project-link">← Back to Projects</a>
+      <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
     </div>
   </div>
 
   <section class="section fade-in">
     <p class="section-label">01</p>
-    <h2 class="section-title">Problem</h2>
-    <p class="section-desc">Personal productivity tools are fragmented: email, calendar, to-do lists, notes, and market-watching apps all live in separate places, and most chat assistants have no persistent memory between conversations. Every session starts from scratch, with no awareness of ongoing priorities or past context. On top of that, most assistants are purely reactive: they wait to be asked instead of noticing what needs attention on their own.</p>
+    <h2 class="section-title" data-en="The problem" data-zh="问题" data-id="Masalah" data-fr="Le problème">The problem</h2>
+    <p class="section-desc" data-en="Email, calendar, notes, and to-do lists all live in separate apps, so simple requests mean switching between several of them. Most chat assistants also forget everything between conversations, and they only act when asked." data-zh="邮件、日历、笔记和待办事项分散在不同应用中，处理一件小事往往要来回切换。多数聊天助手在对话结束后便忘记一切，而且只有被询问时才会行动。" data-id="Email, kalender, catatan, dan daftar tugas tersebar di aplikasi berbeda, sehingga permintaan sederhana pun harus berpindah-pindah aplikasi. Kebanyakan asisten chat juga lupa segalanya setelah percakapan selesai dan hanya bertindak bila diminta." data-fr="E-mails, calendrier, notes et listes de tâches se trouvent dans des applications séparées ; la moindre demande oblige à passer de l&#x27;une à l&#x27;autre. La plupart des assistants oublient tout entre deux conversations et n&#x27;agissent que sur demande.">Email, calendar, notes, and to-do lists all live in separate apps, so simple requests mean switching between several of them. Most chat assistants also forget everything between conversations, and they only act when asked.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">02</p>
-    <h2 class="section-title">Solution / System Type</h2>
-    <p class="section-desc">A long-running, stateful conversational agent (Telegram bot plus a companion web dashboard) built on Claude, not a stateless chatbot. It runs an agentic tool-use loop that can chain several actions per request, backed by a structured, git-tracked knowledge base (bio and context, current priorities, playbooks for recurring workflows, per-project status notes, and a running log of past decisions) that gets loaded into every conversation, so it retains context, preferences, and priorities across sessions instead of treating each message as a cold start. A small number of specific people, beyond the primary user, can message it directly in a locked-down mode limited to reporting status on the one project they're responsible for, keeping full assistant access reserved for the owner.</p>
+    <h2 class="section-title" data-en="What I built" data-zh="我的方案" data-id="Yang saya buat" data-fr="Ce que j&#x27;ai réalisé">What I built</h2>
+    <p class="section-desc" data-en="An AI assistant built on Claude that can take action, not just answer. It has more than 80 tools, such as reading email, adding a calendar event, or recording an expense, and it can combine several of them to finish one request." data-zh="一个基于 Claude、不仅能回答还能执行操作的 AI 助手。它拥有 80 多个工具，例如读取邮件、添加日程、记录支出，并可组合使用多个工具来完成一项请求。" data-id="Asisten AI berbasis Claude yang bisa bertindak, bukan hanya menjawab. Ada lebih dari 80 tool, misalnya membaca email, menambah acara kalender, atau mencatat pengeluaran, dan beberapa tool bisa digabungkan untuk menyelesaikan satu permintaan." data-fr="Un assistant IA construit sur Claude, capable d&#x27;agir et pas seulement de répondre. Il dispose de plus de 80 outils (lire un e-mail, ajouter un événement, enregistrer une dépense) et peut en combiner plusieurs pour traiter une demande.">An AI assistant built on Claude that can take action, not just answer. It has more than 80 tools, such as reading email, adding a calendar event, or recording an expense, and it can combine several of them to finish one request.</p>
+    <p class="section-desc" data-en="I can reach it through a web dashboard, Telegram, WhatsApp, or EJ Passport, a pocket voice device. I adapted the device&#x27;s firmware from FoloToy&#x27;s open-source code." data-zh="可通过网页面板、Telegram、WhatsApp 或便携语音设备 EJ Passport 使用；该设备的固件由我基于 FoloToy 开源代码改编。" data-id="Saya mengaksesnya lewat dasbor web, Telegram, WhatsApp, atau EJ Passport, perangkat suara portabel yang firmware-nya saya adaptasi dari kode open-source FoloToy." data-fr="J&#x27;y accède par un tableau de bord web, Telegram, WhatsApp ou EJ Passport, un appareil vocal de poche dont j&#x27;ai adapté le firmware à partir du code open source de FoloToy.">I can reach it through a web dashboard, Telegram, WhatsApp, or EJ Passport, a pocket voice device. I adapted the device's firmware from FoloToy's open-source code.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">03</p>
-    <h2 class="section-title">Process</h2>
-    <p class="section-desc">The assistant runs continuously across two entry points, Telegram and a FastAPI web dashboard (to-do list, calendar, memories, live activity feed), served from one process. Each incoming message goes through a consistent pipeline: persist the message, build a context-aware system prompt from the knowledge base and memory (tailored per platform, terser on chat, fuller on the dashboard), run the Claude tool-use loop against a wide tool schema, execute whichever tools are called, then persist and stream the reply back. A background scheduler fires proactive routines on its own, such as a daily morning briefing and an evening reflection, without being asked. Actions with a real-world effect, sending a message or placing a trade, require explicit confirmation before the assistant actually executes them.</p>
+    <h2 class="section-title" data-en="How it works" data-zh="工作原理" data-id="Cara kerjanya" data-fr="Comment ça marche">How it works</h2>
+    <ol style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="I send a message or speak. Speech is turned into text first." data-zh="我发送文字或语音，语音会先转换为文字。" data-id="Saya mengirim pesan atau berbicara; suara diubah dulu menjadi teks." data-fr="J&#x27;envoie un message ou je parle ; la voix est d&#x27;abord convertie en texte.">I send a message or speak. Speech is turned into text first.</li>
+      <li data-en="EJ adds the background it needs: my priorities, saved memories, and recent messages." data-zh="EJ 补充所需背景信息：我的优先事项、已保存的记忆和近期消息。" data-id="EJ menambahkan konteks yang diperlukan: prioritas saya, memori tersimpan, dan pesan terbaru." data-fr="EJ ajoute le contexte utile : mes priorités, les souvenirs enregistrés et les messages récents.">EJ adds the background it needs: my priorities, saved memories, and recent messages.</li>
+      <li data-en="Claude decides which tools to use, runs them one step at a time, and checks each result before continuing." data-zh="Claude 决定使用哪些工具，逐步执行，并在继续之前检查每一步的结果。" data-id="Claude menentukan tool yang dipakai, menjalankannya selangkah demi selangkah, dan memeriksa setiap hasil sebelum lanjut." data-fr="Claude choisit les outils, les exécute étape par étape et vérifie chaque résultat avant de continuer.">Claude decides which tools to use, runs them one step at a time, and checks each result before continuing.</li>
+      <li data-en="Before sending an email or message for me, it is instructed to ask for my confirmation." data-zh="在代我发送邮件或消息之前，它会按指令先征求我的确认。" data-id="Sebelum mengirim email atau pesan atas nama saya, EJ diinstruksikan untuk meminta konfirmasi." data-fr="Avant d&#x27;envoyer un e-mail ou un message en mon nom, il a pour consigne de me demander confirmation.">Before sending an email or message for me, it is instructed to ask for my confirmation.</li>
+      <li data-en="On a schedule, it also sends me a morning briefing and an evening reflection without being asked." data-zh="它还会按计划主动发送早间简报和晚间回顾。" data-id="Secara terjadwal, EJ juga mengirim briefing pagi dan refleksi malam tanpa diminta." data-fr="À heures fixes, il m&#x27;envoie aussi un briefing le matin et un bilan le soir, sans que je le demande.">On a schedule, it also sends me a morning briefing and an evening reflection without being asked.</li>
+    </ol>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">04</p>
-    <h2 class="section-title">Data Source</h2>
-    <p class="section-desc">The knowledge base is a set of version-controlled Markdown files read directly off disk at prompt-build time (no vector database or retrieval step; the relevant context file is injected whole). Conversations, tasks, memories, and project updates persist in a local database. External data comes from standard productivity APIs (email, calendar, documents, spreadsheets, cloud storage) and, for the market-analysis skill, public real-time price feeds for stocks, ETFs, and crypto, plus voice-note transcription for hands-free input.</p>
+    <h2 class="section-title" data-en="The data" data-zh="数据" data-id="Data" data-fr="Les données">The data</h2>
+    <p class="section-desc" data-en="Personal notes and instructions are kept in simple text files, and conversations, tasks, and memories in a database. Email, calendar, and documents come from my Google account, and market prices from public sources." data-zh="个人笔记与指令保存在简单的文本文件中，对话、任务与记忆保存在数据库中。邮件、日历和文档来自我的 Google 账户，市场价格来自公开数据源。" data-id="Catatan pribadi dan instruksi disimpan dalam berkas teks sederhana, sedangkan percakapan, tugas, dan memori disimpan di database. Email, kalender, dan dokumen berasal dari akun Google saya, harga pasar dari sumber publik." data-fr="Les notes personnelles et les consignes sont de simples fichiers texte ; conversations, tâches et souvenirs sont dans une base de données. E-mails, calendrier et documents viennent de mon compte Google, les cours de bourse de sources publiques.">Personal notes and instructions are kept in simple text files, and conversations, tasks, and memories in a database. Email, calendar, and documents come from my Google account, and market prices from public sources.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">05</p>
-    <h2 class="section-title">Result</h2>
-    <p class="section-desc">A single assistant reachable by web, Telegram, WhatsApp, and the EJ Passport voice badge that handles scheduling, a dashboard with to-do list and calendar, long-term memory, cloud drive access, document creation, voice commands, and daily reminders. An added skill computes RSI and annualized volatility signals from price history for a watchlist, models the probability of hitting analyst price targets, and can place real buy or sell orders through a brokerage API (paper-trading by default). It also runs unattended: briefings and reflections fire on a schedule, and status updates from the small circle of contributors are collected passively and surfaced on request rather than living in a chat someone has to remember to check.</p>
+    <h2 class="section-title" data-en="The result" data-zh="成果" data-id="Hasil" data-fr="Le résultat">The result</h2>
+    <p class="section-desc" data-en="One place to plan my day, write documents, track tasks and spending, and follow the markets. It also has an optional stock-trading tool, which uses practice money by default." data-zh="在一处即可安排日程、撰写文档、跟踪任务与支出，并关注市场动态。它还带有可选的股票交易工具，默认使用模拟资金。" data-id="Satu tempat untuk merencanakan hari, menulis dokumen, memantau tugas dan pengeluaran, serta mengikuti pasar. Ada juga tool perdagangan saham opsional yang secara bawaan memakai uang simulasi." data-fr="Un seul endroit pour planifier ma journée, rédiger des documents, suivre tâches et dépenses, et surveiller les marchés. Un outil de trading optionnel utilise par défaut de l&#x27;argent fictif.">One place to plan my day, write documents, track tasks and spending, and follow the markets. It also has an optional stock-trading tool, which uses practice money by default.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">06</p>
-    <h2 class="section-title">Challenges &amp; Opportunities</h2>
+    <h2 class="section-title" data-en="Limits and next steps" data-zh="局限与后续计划" data-id="Keterbatasan dan langkah berikutnya" data-fr="Limites et prochaines étapes">Limits and next steps</h2>
     <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
-      <li><strong>No retrieval layer.</strong> The entire knowledge base loads into every system prompt (mitigated with prompt caching to keep the token cost down on repeat calls), which is simple and fully faithful to the source but won't scale indefinitely as the knowledge base grows.</li>
-      <li><strong>Confirmation-before-send is currently a prompt-level instruction, not a hard code gate.</strong> Moving it to a stronger, code-enforced check is the highest-priority item on the list, especially given the trade-execution skill can be configured to run in live-money mode.</li>
-      <li><strong>Contributor access is enforced by an instruction embedded in the system prompt</strong> for the restricted mode, not a separate tool allowlist beyond what's actually wired in; worth periodically verifying it stays inside those rails.</li>
-      <li><strong>Opportunity:</strong> the restricted-contributor pattern (one project, one person, one narrow prompt) is a reusable shape for adding more limited-access reporters without growing anyone's access beyond what they need, and could generalize into a proper role/permission table.</li>
-      <li>Extending the assistant's proactive/scheduled routines and generalizing its permission model as more integrations are added.</li>
+      <li data-en="The confirmation step is an instruction to the AI, not yet a hard block in the code. Building that block is the top priority." data-zh="目前的确认步骤是给 AI 的指令，尚未在代码层面强制执行；实现强制拦截是首要改进事项。" data-id="Langkah konfirmasi masih berupa instruksi untuk AI, belum penghalang di dalam kode. Membangunnya adalah prioritas utama." data-fr="La confirmation est une consigne donnée à l&#x27;IA, pas encore un blocage dans le code. C&#x27;est la priorité numéro un.">The confirmation step is an instruction to the AI, not yet a hard block in the code. Building that block is the top priority.</li>
+      <li data-en="EJ reads its notes in full each time. This is reliable now, but a search step will be needed as the notes grow." data-zh="EJ 每次都会完整读取笔记。目前这种方式很可靠，但随着笔记增多，将需要加入检索步骤。" data-id="EJ membaca seluruh catatannya setiap kali. Cara ini andal untuk saat ini, tetapi akan perlu langkah pencarian seiring bertambahnya catatan." data-fr="EJ relit ses notes en entier à chaque fois. C&#x27;est fiable aujourd&#x27;hui, mais une étape de recherche sera nécessaire quand elles grossiront.">EJ reads its notes in full each time. This is reliable now, but a search step will be needed as the notes grow.</li>
+      <li data-en="Next, I want a set of test tasks that measures how often EJ picks the right tool." data-zh="下一步计划建立一套测试任务，衡量 EJ 选对工具的频率。" data-id="Berikutnya, saya ingin membuat kumpulan tugas uji untuk mengukur seberapa sering EJ memilih tool yang tepat." data-fr="Prochaine étape : un jeu de tâches de test mesurant la fréquence à laquelle EJ choisit le bon outil.">Next, I want a set of test tasks that measures how often EJ picks the right tool.</li>
     </ul>
   </section>
 
   <div class="page-footer-nav">
-    <a href="projects.html" class="project-link">← Back to Projects</a>
+    <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
   </div>
 
 </div>

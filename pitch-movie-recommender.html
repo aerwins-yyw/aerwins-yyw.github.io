@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Movie Recommendation Engine: One-Page Pitch — Erwin Susanto</title>
+  <title>Movie Recommendation Engine — Erwin Susanto</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -16,52 +16,64 @@
   <div class="page-header">
     <div class="page-header-row">
       <div>
-        <p class="page-header-eyebrow">Project Pitch</p>
-        <h1 class="page-header-title">Movie Recommendation Engine</h1>
-        <p class="page-header-sub">Predicting how a user would rate a movie they hadn't seen, the core problem behind recommender systems, using a 10-million-rating MovieLens subset for the Harvard Data Science capstone.</p>
+        <p class="page-header-eyebrow" data-en="Project Details" data-zh="项目详情" data-id="Detail Proyek" data-fr="Détails du projet">Project Details</p>
+        <h1 class="page-header-title" data-en="Movie Recommendation Engine" data-zh="电影推荐系统" data-id="Mesin Rekomendasi Film" data-fr="Moteur de recommandation de films">Movie Recommendation Engine</h1>
+        <p class="page-header-sub" data-en="Predicting how many stars a user would give a movie they have not seen. Final project for the Harvard Data Science certificate." data-zh="预测用户会给未看过的电影打多少星。哈佛数据科学证书毕业项目。" data-id="Memprediksi berapa bintang yang akan diberikan pengguna untuk film yang belum ditonton. Proyek akhir sertifikat Data Science Harvard." data-fr="Prédire combien d&#x27;étoiles un utilisateur donnerait à un film qu&#x27;il n&#x27;a pas vu. Projet final du certificat Data Science de Harvard.">Predicting how many stars a user would give a movie they have not seen. Final project for the Harvard Data Science certificate.</p>
       </div>
-      <a href="projects.html" class="project-link">← Back to Projects</a>
+      <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
     </div>
   </div>
 
   <section class="section fade-in">
     <p class="section-label">01</p>
-    <h2 class="section-title">Problem</h2>
-    <p class="section-desc">Every "you might also like" recommendation ultimately rests on the same question: how would this specific person rate something they haven't experienced yet? Getting a reliable answer at scale, across thousands of movies and tens of thousands of users, is the core modeling problem behind recommender systems, and a naive approach (like just using each movie's average rating) leaves a lot of predictable variation on the table.</p>
+    <h2 class="section-title" data-en="The problem" data-zh="问题" data-id="Masalah" data-fr="Le problème">The problem</h2>
+    <p class="section-desc" data-en="Streaming services and shops recommend things by guessing how much you would like them. The simplest guess is the average rating, but that ignores personal taste: some people love horror films, and some rate everything highly." data-zh="流媒体平台和商店通过预测你的喜好来推荐内容。最简单的办法是用平均评分，但这忽略了个人口味：有人钟爱恐怖片，也有人给什么都打高分。" data-id="Layanan streaming dan toko memberi rekomendasi dengan menebak seberapa suka Anda pada sesuatu. Tebakan paling sederhana adalah rating rata-rata, tetapi itu mengabaikan selera pribadi: ada yang suka film horor, ada yang memberi nilai tinggi untuk semuanya." data-fr="Les services de streaming et les boutiques font des recommandations en devinant ce qui vous plaira. Le plus simple est la note moyenne, mais elle ignore les goûts : certains adorent l&#x27;horreur, d&#x27;autres notent tout très haut.">Streaming services and shops recommend things by guessing how much you would like them. The simplest guess is the average rating, but that ignores personal taste: some people love horror films, and some rate everything highly.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">02</p>
-    <h2 class="section-title">Solution / System Type</h2>
-    <p class="section-desc">A supervised regression problem solved through progressively richer models, ending in regularized matrix factorization, the same family of techniques behind the original Netflix Prize-winning recommenders. Each model was validated on a held-out test set before moving to the next, and the final model was evaluated only once against a separate final hold-out set that had never been seen during development, to get an honest read on real-world accuracy.</p>
+    <h2 class="section-title" data-en="What I built" data-zh="我的方案" data-id="Yang saya buat" data-fr="Ce que j&#x27;ai réalisé">What I built</h2>
+    <p class="section-desc" data-en="A series of models, each adding one idea to the previous one. The last one uses matrix factorization, a technique made famous by the Netflix Prize. It finds hidden taste patterns by looking at which users rate movies in similar ways." data-zh="一系列逐步改进的模型，每个都在前一个的基础上加入一个新思路。最终模型采用因 Netflix Prize 竞赛而闻名的矩阵分解技术，通过分析哪些用户的打分方式相似，发现隐藏的偏好模式。" data-id="Serangkaian model, masing-masing menambahkan satu gagasan pada model sebelumnya. Model terakhir memakai matrix factorization, teknik yang terkenal lewat Netflix Prize. Teknik ini menemukan pola selera tersembunyi dengan melihat pengguna yang memberi rating secara serupa." data-fr="Une série de modèles, chacun ajoutant une idée au précédent. Le dernier utilise la factorisation matricielle, rendue célèbre par le Netflix Prize : elle révèle des goûts implicites en repérant les utilisateurs qui notent de façon similaire.">A series of models, each adding one idea to the previous one. The last one uses matrix factorization, a technique made famous by the Netflix Prize. It finds hidden taste patterns by looking at which users rate movies in similar ways.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">03</p>
-    <h2 class="section-title">Process</h2>
-    <p class="section-desc">The model evolved in stages: a constant-value baseline, then the dataset's global mean rating, then a movie-specific effect, then user and genre effects added on top, then an attempt at a time effect (tried three ways: GAM, kernel smoothing, and LOESS), then regularization to shrink noisy effects estimated from very few ratings, and finally matrix factorization using Funk's SVD algorithm. The number of latent features for the factorization was tuned by testing a range of candidate values and picking the one with the lowest error on the test set, landing on 12 features as the sweet spot between underfitting and overfitting.</p>
+    <h2 class="section-title" data-en="How it works" data-zh="工作原理" data-id="Cara kerjanya" data-fr="Comment ça marche">How it works</h2>
+    <p class="section-desc" data-en="The table shows the typical error (RMSE), in stars, after each step. Lower is better." data-zh="下表列出每一步之后的典型误差（RMSE，单位为星），数值越低越好。" data-id="Tabel ini menunjukkan galat tipikal (RMSE) dalam satuan bintang setelah setiap langkah. Makin rendah makin baik." data-fr="Le tableau indique l&#x27;erreur typique (RMSE), en étoiles, après chaque étape. Plus elle est basse, mieux c&#x27;est.">The table shows the typical error (RMSE), in stars, after each step. Lower is better.</p>
+    <table style="width:100%; max-width:640px; border-collapse:collapse; font-size:12px; color:var(--text-3); line-height:1.6; margin:0 0 20px;">
+      <tbody>
+        <tr><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); " data-en="Always guess the average rating" data-zh="始终预测平均分" data-id="Selalu menebak rating rata-rata" data-fr="Toujours prédire la note moyenne">Always guess the average rating</td><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap; font-weight:600; color:var(--text)" data-en="1.0600" data-zh="1.0600" data-id="1,0600" data-fr="1,0600">1.0600</td></tr>
+        <tr><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); " data-en="Add how well liked each movie is" data-zh="加入每部电影的受欢迎程度" data-id="Menambahkan seberapa disukai setiap film" data-fr="Ajouter la popularité de chaque film">Add how well liked each movie is</td><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap; font-weight:600; color:var(--text)" data-en="0.9432" data-zh="0.9432" data-id="0,9432" data-fr="0,9432">0.9432</td></tr>
+        <tr><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); " data-en="Add how generous each user is, and the genre" data-zh="加入每位用户的打分习惯与影片类型" data-id="Menambahkan kebiasaan rating pengguna dan genre" data-fr="Ajouter la générosité de l&#x27;utilisateur et le genre">Add how generous each user is, and the genre</td><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap; font-weight:600; color:var(--text)" data-en="0.8658" data-zh="0.8658" data-id="0,8658" data-fr="0,8658">0.8658</td></tr>
+        <tr><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); " data-en="Trust movies and users with few ratings less (regularization)" data-zh="降低评分较少的电影和用户的权重（正则化）" data-id="Mengurangi bobot film dan pengguna dengan sedikit rating (regularisasi)" data-fr="Accorder moins de poids aux films et utilisateurs peu notés (régularisation)">Trust movies and users with few ratings less (regularization)</td><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap; font-weight:600; color:var(--text)" data-en="0.8647" data-zh="0.8647" data-id="0,8647" data-fr="0,8647">0.8647</td></tr>
+        <tr><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); " data-en="Add hidden taste patterns (matrix factorization)" data-zh="加入隐藏的偏好模式（矩阵分解）" data-id="Menambahkan pola selera tersembunyi (matrix factorization)" data-fr="Ajouter les goûts implicites (factorisation matricielle)">Add hidden taste patterns (matrix factorization)</td><td style="padding:8px 12px 8px 0; border-bottom:1px solid var(--border); text-align:right; white-space:nowrap; font-weight:600; color:var(--text)" data-en="0.8018" data-zh="0.8018" data-id="0,8018" data-fr="0,8018">0.8018</td></tr>
+      </tbody>
+    </table>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">04</p>
-    <h2 class="section-title">Data Source</h2>
-    <p class="section-desc">The MovieLens 10M dataset from GroupLens research lab (via the dslabs package): roughly 10 million ratings covering 10,677 movies and 69,878 users, split into a training set, a test set for model selection, and a final hold-out set reserved exclusively for the last, single evaluation.</p>
+    <h2 class="section-title" data-en="The data" data-zh="数据" data-id="Data" data-fr="Les données">The data</h2>
+    <p class="section-desc" data-en="The MovieLens 10M dataset from the GroupLens research lab: about 10 million ratings from 0.5 to 5 stars, covering 10,677 movies and 69,878 users. A separate part was set aside and used only once, at the end, for a fair final test." data-zh="GroupLens 研究实验室的 MovieLens 10M 数据集：约 1000 万条 0.5 至 5 星的评分，涵盖 10,677 部电影和 69,878 名用户。其中一部分数据被单独留出，仅在最后使用一次，以确保最终测试公正。" data-id="Dataset MovieLens 10M dari lab riset GroupLens: sekitar 10 juta rating dari 0,5 hingga 5 bintang, mencakup 10.677 film dan 69.878 pengguna. Sebagian data disisihkan dan hanya dipakai sekali di akhir agar pengujian final adil." data-fr="Le jeu de données MovieLens 10M du laboratoire GroupLens : environ 10 millions de notes de 0,5 à 5 étoiles, pour 10 677 films et 69 878 utilisateurs. Une partie a été mise de côté et utilisée une seule fois, à la fin, pour un test final équitable.">The MovieLens 10M dataset from the GroupLens research lab: about 10 million ratings from 0.5 to 5 stars, covering 10,677 movies and 69,878 users. A separate part was set aside and used only once, at the end, for a fair final test.</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">05</p>
-    <h2 class="section-title">Result</h2>
-    <p class="section-desc">RMSE improved at every stage: 1.4659 for a constant baseline, 1.0600 using the dataset mean, 0.9432 adding a movie effect, 0.8658 adding user and genre effects, 0.8647 after regularization, and 0.8018 for the final regularized matrix-factorization model (12 latent features) on the untouched final hold-out set, the model actually used for the project's conclusion.</p>
+    <h2 class="section-title" data-en="The result" data-zh="成果" data-id="Hasil" data-fr="Le résultat">The result</h2>
+    <p class="section-desc" data-en="On ratings it had never seen, the final model had a typical error of 0.80 stars, about 24% lower than always guessing the average (1.06)." data-zh="在从未见过的评分上，最终模型的典型误差为 0.80 星，比始终预测平均分（1.06 星）低约 24%。" data-id="Pada rating yang belum pernah dilihat, galat tipikal model akhir adalah 0,80 bintang, sekitar 24% lebih rendah daripada selalu menebak rata-rata (1,06)." data-fr="Sur des notes jamais vues, l&#x27;erreur typique du modèle final est de 0,80 étoile, soit environ 24 % de moins qu&#x27;en prédisant toujours la moyenne (1,06).">On ratings it had never seen, the final model had a typical error of 0.80 stars, about 24% lower than always guessing the average (1.06).</p>
   </section>
 
   <section class="section fade-in">
     <p class="section-label">06</p>
-    <h2 class="section-title">Challenges &amp; Opportunities</h2>
-    <p class="section-desc">Adding a time effect, tried three different ways, didn't meaningfully improve accuracy over the simpler movie/user/genre model, a useful negative result showing that more modeling complexity doesn't automatically pay off. Matrix factorization needed careful handling of users or movies present in the final hold-out set but rare or absent in training, to avoid the model silently failing on data it had never really learned from. A final RMSE of 0.80 is a solid result but still leaves real average error on the table, and closing that gap further would trade meaningfully more complexity for comparatively smaller gains, a genuine cost/benefit call rather than an unfinished job.</p>
+    <h2 class="section-title" data-en="Limits and next steps" data-zh="局限与后续计划" data-id="Keterbatasan dan langkah berikutnya" data-fr="Limites et prochaines étapes">Limits and next steps</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="I also tested whether the date of a rating matters, in three different ways. It made almost no difference, so I left it out." data-zh="我还用三种方法检验了评分时间的影响，结果几乎没有差别，因此未纳入模型。" data-id="Saya juga menguji pengaruh waktu pemberian rating dengan tiga cara. Hampir tidak ada bedanya, jadi tidak saya masukkan." data-fr="J&#x27;ai aussi testé, de trois façons, l&#x27;effet de la date de la note. La différence était quasi nulle, je ne l&#x27;ai donc pas gardée.">I also tested whether the date of a rating matters, in three different ways. It made almost no difference, so I left it out.</li>
+      <li data-en="New users and movies with few ratings are still hard to predict, because there is little to learn from." data-zh="对于评分很少的新用户和新电影，由于可学习的信息有限，预测仍然困难。" data-id="Pengguna baru dan film dengan sedikit rating masih sulit diprediksi karena datanya terbatas." data-fr="Les nouveaux utilisateurs et les films peu notés restent difficiles à prédire, faute de données.">New users and movies with few ratings are still hard to predict, because there is little to learn from.</li>
+    </ul>
   </section>
 
   <div class="page-footer-nav">
-    <a href="projects.html" class="project-link">← Back to Projects</a>
+    <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
   </div>
 
 </div>

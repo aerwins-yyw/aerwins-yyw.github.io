@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intelligent Investing: Stock Valuation App — Erwin Susanto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=12" />
+</head>
+<body>
+
+<div class="page">
+
+  <div class="page-header">
+    <div class="page-header-row">
+      <div>
+        <p class="page-header-eyebrow" data-en="Project Details" data-zh="项目详情" data-id="Detail Proyek" data-fr="Détails du projet">Project Details</p>
+        <h1 class="page-header-title" data-en="Intelligent Investing: Stock Valuation App" data-zh="Intelligent Investing：股票估值应用" data-id="Intelligent Investing: Aplikasi Valuasi Saham" data-fr="Intelligent Investing : application de valorisation d&#x27;actions">Intelligent Investing: Stock Valuation App</h1>
+        <p class="page-header-sub" data-en="A web app that answers two questions about a company: what is its stock worth, and what is the most I should pay for it?" data-zh="一款回答两个问题的网页应用：一家公司的股票值多少钱？最高应以什么价格买入？" data-id="Aplikasi web yang menjawab dua pertanyaan: berapa nilai wajar saham sebuah perusahaan, dan berapa harga tertinggi yang layak dibayar?" data-fr="Une application web qui répond à deux questions : que vaut l&#x27;action d&#x27;une entreprise, et quel prix maximal payer ?">A web app that answers two questions about a company: what is its stock worth, and what is the most I should pay for it?</p>
+      </div>
+      <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
+    </div>
+  </div>
+
+  <section class="section fade-in">
+    <p class="section-label">01</p>
+    <h2 class="section-title" data-en="The problem" data-zh="问题" data-id="Masalah" data-fr="Le problème">The problem</h2>
+    <p class="section-desc" data-en="Many stock tools give a single target price without showing how they got it. That hides the assumptions, and it mixes up two different things: what a company is worth today, and what price would give the buyer a good return." data-zh="许多股票工具只给出一个目标价，却不说明推导过程。这不仅掩盖了背后的假设，也混淆了两件事：公司今天值多少钱，以及以什么价格买入才能获得理想回报。" data-id="Banyak alat analisis saham hanya memberi satu harga target tanpa menjelaskan asalnya. Asumsinya jadi tersembunyi, dan dua hal yang berbeda tercampur: nilai perusahaan hari ini, dan harga beli yang memberi imbal hasil yang baik." data-fr="Beaucoup d&#x27;outils donnent un seul objectif de cours sans expliquer le calcul. Cela masque les hypothèses et confond deux choses : la valeur actuelle de l&#x27;entreprise et le prix qui offrirait un bon rendement à l&#x27;acheteur.">Many stock tools give a single target price without showing how they got it. That hides the assumptions, and it mixes up two different things: what a company is worth today, and what price would give the buyer a good return.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">02</p>
+    <h2 class="section-title" data-en="What I built" data-zh="我的方案" data-id="Yang saya buat" data-fr="Ce que j&#x27;ai réalisé">What I built</h2>
+    <p class="section-desc" data-en="A step-by-step app based on my own written valuation method. The core idea is simple: a fair price is what the company really earns per share, multiplied by what those earnings are reasonably worth." data-zh="一款基于我本人编写的估值方法、逐步引导的应用。核心思路很简单：合理价格等于公司真实的每股盈利，乘以这份盈利的合理倍数。" data-id="Aplikasi langkah demi langkah berdasarkan metode valuasi yang saya susun sendiri. Gagasan intinya sederhana: harga wajar adalah laba riil per saham dikalikan kelipatan yang wajar untuk laba tersebut." data-fr="Une application guidée, fondée sur ma propre méthode de valorisation. L&#x27;idée est simple : un prix juste correspond au bénéfice réel par action, multiplié par ce que ce bénéfice vaut raisonnablement.">A step-by-step app based on my own written valuation method. The core idea is simple: a fair price is what the company really earns per share, multiplied by what those earnings are reasonably worth.</p>
+    <p class="section-desc" data-en="Claude does the research, and a separate calculation engine does the math. The AI never calculates the valuation itself." data-zh="Claude 负责调研，独立的计算引擎负责运算，AI 本身从不计算估值。" data-id="Claude melakukan riset, sedangkan mesin hitung terpisah melakukan perhitungan. AI tidak pernah menghitung valuasinya sendiri." data-fr="Claude fait les recherches, un moteur distinct fait les calculs. L&#x27;IA ne calcule jamais elle-même la valorisation.">Claude does the research, and a separate calculation engine does the math. The AI never calculates the valuation itself.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">03</p>
+    <h2 class="section-title" data-en="How it works" data-zh="工作原理" data-id="Cara kerjanya" data-fr="Comment ça marche">How it works</h2>
+    <ol style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="Claude searches the web for the company&#x27;s figures and proposes assumptions. Each figure comes with its source, or is marked as an estimate." data-zh="Claude 联网搜索公司数据并提出假设，每个数字都附有来源，或标明为估算值。" data-id="Claude mencari data perusahaan di web dan mengusulkan asumsi. Setiap angka disertai sumbernya, atau ditandai sebagai perkiraan." data-fr="Claude cherche les chiffres de l&#x27;entreprise sur le web et propose des hypothèses. Chaque chiffre est accompagné de sa source ou signalé comme estimation.">Claude searches the web for the company's figures and proposes assumptions. Each figure comes with its source, or is marked as an estimate.</li>
+      <li data-en="The app adjusts the method to the type of business. A bank, a property trust, and a fast-growing company are not valued the same way; there are ten types in total." data-zh="应用根据企业类型调整方法。银行、房地产信托与高成长公司的估值方式各不相同，共支持十种类型。" data-id="Aplikasi menyesuaikan metode dengan jenis usaha. Bank, dana properti (REIT), dan perusahaan yang tumbuh cepat dinilai dengan cara berbeda; totalnya ada sepuluh jenis." data-fr="L&#x27;application adapte la méthode au type d&#x27;entreprise. Une banque, une foncière et une société en forte croissance ne s&#x27;évaluent pas de la même façon ; dix types sont prévus.">The app adjusts the method to the type of business. A bank, a property trust, and a fast-growing company are not valued the same way; there are ten types in total.</li>
+      <li data-en="The engine works out a low, middle, and high scenario, then the highest price that still meets the investor&#x27;s target return." data-zh="计算引擎得出悲观、中性与乐观三种情景，再计算仍能满足投资者目标回报的最高买入价。" data-id="Mesin menghitung skenario rendah, menengah, dan tinggi, lalu harga tertinggi yang masih memenuhi target imbal hasil investor." data-fr="Le moteur calcule un scénario bas, moyen et haut, puis le prix maximal compatible avec le rendement visé.">The engine works out a low, middle, and high scenario, then the highest price that still meets the investor's target return.</li>
+      <li data-en="A cross-check shows what the current share price already assumes about the future." data-zh="通过交叉检验，展示当前股价已隐含了哪些对未来的预期。" data-id="Pemeriksaan silang menunjukkan asumsi masa depan yang sudah tercermin dalam harga saham saat ini." data-fr="Une vérification croisée montre ce que le cours actuel suppose déjà de l&#x27;avenir.">A cross-check shows what the current share price already assumes about the future.</li>
+    </ol>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">04</p>
+    <h2 class="section-title" data-en="The data" data-zh="数据" data-id="Data" data-fr="Les données">The data</h2>
+    <p class="section-desc" data-en="Public company information that Claude finds online, plus the assumptions the user enters or changes. Claude is instructed to label estimates and to list anything it could not find." data-zh="数据来自 Claude 在网上查到的公开公司信息，以及用户输入或修改的假设。Claude 会按指令标明估算值，并列出未能查到的信息。" data-id="Informasi publik perusahaan yang ditemukan Claude secara online, ditambah asumsi yang dimasukkan atau diubah pengguna. Claude diinstruksikan untuk menandai perkiraan dan mencantumkan hal yang tidak ditemukannya." data-fr="Des informations publiques trouvées en ligne par Claude, plus les hypothèses saisies ou modifiées par l&#x27;utilisateur. Claude a pour consigne de signaler les estimations et de lister ce qu&#x27;il n&#x27;a pas trouvé.">Public company information that Claude finds online, plus the assumptions the user enters or changes. Claude is instructed to label estimates and to list anything it could not find.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">05</p>
+    <h2 class="section-title" data-en="The result" data-zh="成果" data-id="Hasil" data-fr="Le résultat">The result</h2>
+    <p class="section-desc" data-en="A working app in which every result can be traced back to its inputs. The calculation engine is covered by about 200 automated tests." data-zh="应用已可运行，每个结果都能追溯到其输入数据。计算引擎由约 200 项自动化测试覆盖。" data-id="Aplikasi yang sudah berfungsi, dengan setiap hasil bisa ditelusuri ke data masukannya. Mesin hitungnya dicakup sekitar 200 pengujian otomatis." data-fr="Une application fonctionnelle où chaque résultat peut être relié à ses données d&#x27;entrée. Le moteur de calcul est couvert par environ 200 tests automatisés.">A working app in which every result can be traced back to its inputs. The calculation engine is covered by about 200 automated tests.</p>
+    <p class="section-desc" data-en="Example: suppose a stock should be worth $320 in five years and pays $4 a year in dividends. An investor who wants 8% a year can pay up to about $234. One who wants 20% a year can pay only about $141." data-zh="举例：假设某股票五年后价值 320 美元，每年派息 4 美元。期望年回报 8% 的投资者最高可支付约 234 美元；期望 20% 的投资者则最高只能支付约 141 美元。" data-id="Contoh: misalkan sebuah saham akan bernilai $320 dalam lima tahun dan membayar dividen $4 per tahun. Investor yang menginginkan imbal hasil 8% per tahun bisa membayar hingga sekitar $234, sedangkan yang menginginkan 20% hanya sekitar $141." data-fr="Exemple : supposons qu&#x27;une action vaille 320 $ dans cinq ans et verse 4 $ de dividende par an. Un investisseur visant 8 % par an peut payer jusqu&#x27;à environ 234 $ ; s&#x27;il vise 20 %, seulement environ 141 $.">Example: suppose a stock should be worth $320 in five years and pays $4 a year in dividends. An investor who wants 8% a year can pay up to about $234. One who wants 20% a year can pay only about $141.</p>
+  </section>
+
+  <section class="section fade-in">
+    <p class="section-label">06</p>
+    <h2 class="section-title" data-en="Limits and next steps" data-zh="局限与后续计划" data-id="Keterbatasan dan langkah berikutnya" data-fr="Limites et prochaines étapes">Limits and next steps</h2>
+    <ul style="font-size:12px; color:var(--text-3); line-height:1.8; margin:0 0 20px; padding-left:18px;">
+      <li data-en="The result is only as good as the assumptions. The app makes them visible, but it cannot predict the future." data-zh="结果的质量取决于假设。应用会清楚呈现这些假设，但无法预测未来。" data-id="Hasilnya hanya sebaik asumsinya. Aplikasi membuat asumsi terlihat jelas, tetapi tidak bisa meramal masa depan." data-fr="Le résultat ne vaut que ce que valent les hypothèses. L&#x27;application les rend visibles, mais ne prédit pas l&#x27;avenir.">The result is only as good as the assumptions. The app makes them visible, but it cannot predict the future.</li>
+      <li data-en="It is an educational tool, not financial advice." data-zh="本应用仅供学习参考，不构成投资建议。" data-id="Ini alat edukasi, bukan nasihat keuangan." data-fr="C&#x27;est un outil pédagogique, pas un conseil financier.">It is an educational tool, not financial advice.</li>
+      <li data-en="Trading fees and taxes are not included in the return yet." data-zh="目前的回报计算尚未计入交易费用和税费。" data-id="Biaya transaksi dan pajak belum diperhitungkan dalam imbal hasil." data-fr="Les frais de transaction et les impôts ne sont pas encore pris en compte.">Trading fees and taxes are not included in the return yet.</li>
+    </ul>
+  </section>
+
+  <div class="page-footer-nav">
+    <a href="projects.html" class="project-link" data-en="← Back to Projects" data-zh="← 返回项目列表" data-id="← Kembali ke Proyek" data-fr="← Retour aux projets">← Back to Projects</a>
+  </div>
+
+</div>
+
+<script src="main.js?v=5"></script>
+<script data-goatcounter="https://erwin-cv.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
